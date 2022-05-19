@@ -356,3 +356,5 @@ Transit projects are more complicated.  Some example actions:
 | Removing a line | Earthquake (to be coded) |
 | Rerouting a bus line | Earthquake (to be coded) |
 | Extending an existing line |  SOL030002_FairfieldVacaville_Stn |
+| Splitting a project into phases (frequency changes) |  RRSP_Alameda_Point_Transit_Improvements |
+| Splitting a project into phases (via multiple .lin files) |  FBP_SM_020_Regional_Express_Buses |
