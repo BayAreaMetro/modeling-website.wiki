@@ -37,7 +37,9 @@ The **six line-haul mode combinations** are: (i) long-haul premium or commuter r
 > > `token_modefac = 'modefac  =   9*2.0,  70*1.0,  20*1.5, 10*1.5,  10*1.5,   10*1.5,   10*1.5'`   
 
 > >  The mode-specific perceived time factor for local bus is 1.0, and they are higher (1.5) for other modes.
+
 Note that the skims themselves represent actual time and perceived time is only used for path building.
+
 # Definitions
 The procedure outputs a 16-table skim for each time-of-day, access/egress, and line-haul mode combination, containing the following:
 |Name	|Definition|	Notes|
