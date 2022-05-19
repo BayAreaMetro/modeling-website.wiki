@@ -353,8 +353,8 @@ Transit projects are more complicated.  Some example actions:
 | Action | Example Project |
 |--------|-----------------|
 | Adding a new line (including transfer links and funnel links) | CC_050025_EBart_to_Antioch |
-| Removing a line | Earthquake (to be coded) |
-| Rerouting a bus line | Earthquake (to be coded) |
+| Removing a line | Earthquake |
+| Rerouting a bus line | Earthquake |
 | Extending an existing line |  SOL030002_FairfieldVacaville_Stn |
 | Splitting a project into phases (frequency changes) |  RRSP_Alameda_Point_Transit_Improvements |
 | Splitting a project into phases (via multiple .lin files) |  FBP_SM_020_Regional_Express_Buses |
