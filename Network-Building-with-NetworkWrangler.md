@@ -318,6 +318,7 @@ Roadway projects can take basically (one or more of) six actions:
 | HOV ramp coding | *AL_044_I880_Whipple_Imps* |
 | FT==8 and TOS==2 | *MAJ_Bay_Area_Forward_all* |
 | SIGCOR==1 and TOS==1 | *FBP_SC_054_SR17_Corridor_Relief* |
+| Add new freeway on/off ramps | *FBP_CC_038_SR242_Clayton_OnOffRamps* |
 
 #### Adding a node
 
@@ -366,4 +367,5 @@ Transit projects are more complicated.  Some example actions:
 | Bus headway adjustment | *FBP_MU_059_ACTransbay_Freq_Incr* |
 | Rail headway adjustment using model year | *FBP_MU_046_ACE_Freq_Inc* |
 | Light station removal and headway change | *FBP_SC_106_VTA_LRT_Modernization* |
+| Deleting bus route | *FBP_SL_026_SolExpressBus* |
 
