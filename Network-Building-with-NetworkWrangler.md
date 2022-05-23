@@ -316,6 +316,8 @@ Roadway projects can take basically (one or more of) six actions:
 | Delete links | *SeaLevelRise_1foot* |
 | Roadway BRT treatment | *FBP_AL_065_Bancroft_Bus_Only* |
 | HOV ramp coding | *AL_044_I880_Whipple_Imps* |
+| FT==8 and TOS==2 | *MAJ_Bay_Area_Forward_all* |
+| SIGCOR==1 and TOS==1 | *FBP_SC_054_SR17_Corridor_Relief* |
 
 #### Adding a node
 
