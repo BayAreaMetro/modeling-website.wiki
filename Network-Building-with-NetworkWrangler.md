@@ -311,8 +311,11 @@ Roadway projects can take basically (one or more of) six actions:
 | Modify attributes for nodes | To be created. |
 | Delete nodes | None yet and this may not ever be necessary |
 | Create new links | To be created |
-| Widen Links | *ALA050014_SR84_Widening* |
+| Widen Roadway Segment | *ALA050014_SR84_Widening* |
+| Roadway diet | *ALA150043_Claremont_road_diet* |
 | Delete links | *SeaLevelRise_1foot* |
+| Roadway BRT treatment | *FBP_AL_065_Bancroft_Bus_Only* |
+| HOV ramp coding | *AL_044_I880_Whipple_Imps* |
 
 #### Adding a node
 
@@ -358,3 +361,6 @@ Transit projects are more complicated.  Some example actions:
 | Extending an existing line |  SOL030002_FairfieldVacaville_Stn |
 | Splitting a project into phases (frequency changes) |  RRSP_Alameda_Point_Transit_Improvements |
 | Splitting a project into phases (via multiple .lin files) |  FBP_SM_020_Regional_Express_Buses |
+| Bus headway adjustment | *FBP_MU_059_ACTransbay_Freq_Incr* |
+| Rail headway adjustment using model year | *FBP_MU_046_ACE_Freq_Inc* |
+
