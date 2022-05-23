@@ -365,4 +365,5 @@ Transit projects are more complicated.  Some example actions:
 | Splitting a project into phases (via multiple .lin files) |  FBP_SM_020_Regional_Express_Buses |
 | Bus headway adjustment | *FBP_MU_059_ACTransbay_Freq_Incr* |
 | Rail headway adjustment using model year | *FBP_MU_046_ACE_Freq_Inc* |
+| Light station removal and headway change | *FBP_SC_106_VTA_LRT_Modernization* |
 
