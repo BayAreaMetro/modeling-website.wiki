@@ -311,7 +311,7 @@ Roadway projects can take basically (one or more of) six actions:
 | Modify attributes for nodes | To be created. |
 | Delete nodes | None yet and this may not ever be necessary |
 | Create new links | To be created |
-| Modify attributes for links | *ALA050014_SR84_Livermore* |
+| Widen Links | *ALA050014_SR84_Widening* |
 | Delete links | *SeaLevelRise_1foot* |
 
 #### Adding a node
