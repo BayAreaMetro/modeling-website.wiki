@@ -303,22 +303,22 @@ Now, [build a test network as described above](#build-a-test-network).
 
 ### Coding a Roadway Project
 
-Roadway projects can take basically (one or more of) six actions:
+Roadway projects typically consist of one (or more) of the following actions:
 
 | Action | Example Project |
 |--------|-----------------|
-| Create new nodes | *SMART* |
+| Create new nodes | *FBP_AL_021_South_Bay_Connect*, *SF_Park_Presidio_HOV_Pilot*, *Transform_SR37_Widening_Interim* |
 | Modify attributes for nodes | To be created. |
 | Delete nodes | None yet and this may not ever be necessary |
-| Create new links | To be created |
-| Widen Roadway Segment | *ALA050014_SR84_Widening* |
-| Roadway diet | *ALA150043_Claremont_road_diet* |
-| Delete links | *SeaLevelRise_1foot* |
-| Roadway BRT treatment | *FBP_AL_065_Bancroft_Bus_Only* |
-| HOV ramp coding | *AL_044_I880_Whipple_Imps* |
+| Create new links | *FBP_AL_055_DubBlvd_NCanyons_Ext*, *FBP_SC_074_US101_BuenaVista_Int*, *SF_991030_101_Doyle_Repl* |
+| Widen Roadway Segment | *ALA050014_SR84_Widening*, *FBP_SM_022_I380_Widening*, *CC_070011_Brentwood_Blvd_Widening* |
+| Roadway diet | *ALA150043_Claremont_road_diet*, *SF_130011_2ndSt_Road_Diet*, *FBP_SL_022_ConomaBlvd_Diet* |
+| Delete links | *SeaLevelRise_1foot*, *SF_070027_Yerba_Buena_Ramp_Imp*, *SCL130001_237_101_MAT_Int_Mod* |
+| Roadway BRT treatment | *FBP_AL_065_Bancroft_Bus_Only*, *CC_170061_Bus_On_Shoulder_680BRT*, *ALA210028_I80_HOV_Bus_Lane_Ext* |
+| HOV ramp coding | *AL_044_I880_Whipple_Imps*, *ALA210027_I80_Powell_Transit_Access* |
 | FT==8 and TOS==2 | *MAJ_Bay_Area_Forward_all* |
 | SIGCOR==1 and TOS==1 | *FBP_SC_054_SR17_Corridor_Relief* |
-| Add new freeway on/off ramps | *FBP_CC_038_SR242_Clayton_OnOffRamps* |
+| Add new freeway on/off ramps | *FBP_CC_038_SR242_Clayton_OnOffRamps*, *FBP_SM_035_Peninsula_101_OnOffRamps* |
 
 #### Adding a node
 
