@@ -10,7 +10,7 @@ This is the documentation website for Bay Area Metro's Travel Model, also known 
 
 [DataRepository](http://data.mtc.ca.gov/data-repository/) - Technical travel model results
 
-[[Consistency]] - Consistency guidelines and data tables for Congestion Management Agencies
+[[Model Consistency, Collaboration, and Transparency]] - Model Consistency, Collaboration, and Transparency guidelines and data tables for County Transportation Agencies
 
 [[InteractiveData]] - Interactive data summaries
 
