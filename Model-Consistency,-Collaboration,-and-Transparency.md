@@ -1,4 +1,4 @@
-[[Home]] > [[TravelModel]] > [[Model-Consistency%2C-Collaboration%2C-and-Transparency]]
+[[Home]] > [[TravelModel]] > [[Model Consistency, Collaboration, and Transparency]]
 
 # Year 2022
 * 
