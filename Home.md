@@ -16,4 +16,4 @@ The old MTC ABAG Analytical Modeling Wiki (http://analytics.mtc.ca.gov/foswiki/M
 
 [Presentations](https://mtcdrive.box.com/v/modeling-foswiki-pres-archive) - Presentation library
 
-[[Code Contribution Best Practices]](https://github.com/BayAreaMetro/modeling-website/wiki/Code-Contribution-Best-Practices)
+[Code Contribution Best Practices](https://github.com/BayAreaMetro/modeling-website/wiki/Code-Contribution-Best-Practices)
