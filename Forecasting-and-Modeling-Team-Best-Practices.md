@@ -1,4 +1,4 @@
-[[Home]] > [[Forecasting and Modeling Team Best Practices]]
+[[Home]] > [[Code Contribution Best Practices]]
 
 ***
 
@@ -6,8 +6,9 @@ See also [Guidelines for Developing Variants of the MTC Travel Models](Guideline
 
 # Background
 
-There are a number of practices I've found useful over the years in creating code/scripts.  In thinking about my motivation for these practices, I think they serve to:
+There are a number of practices found to be useful in creating code/scripts.  These practices serve to:
 * facilitate collaboration by making code/script easier for others to use and understand
+* facilitate collaboration by establishing common work flows
 * enable us to reproduce results (or results with small variants)
 
 # Source Control 
