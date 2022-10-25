@@ -32,7 +32,7 @@ These instructions are written assuming installation on Windows (tested on Windo
 * **Install [Github Desktop](https://desktop.github.com/).**  You can use this for the next step, cloning *NetworkWrangler* from Github, and also for committing changes to the *NetworkWrangler* network configuration back to github.
 * **Clone [NetworkWrangler from Github](https://github.com/BayAreaMetro/NetworkWrangler)** and keep track of where you cloned it.  We typically clone it into our personal `Documents` folder or `Documents\GitHub`.  For example, Flavia's installation is in `C:\Users\ftsang\Documents\GitHub\NetworkWrangler`.
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
-* **Install [Box Drive](https://www.box.com/resources/downloads/drive).**  ~~This is because our 2015 base networks are in Box and using Box Drive ensures you're testing with the most recent versions.  If you don't have access to the [2015 base network inputs here](https://mtcdrive.box.com/s/qbkhr1y6gedifou5i84nm41frtrsco5k), contact a member of the modeling team.  Take note of where Box Drive syncs this folder to your local disk since you'll need that to [Build a network](#build-a-network) below.~~  2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
+* **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
 
 
 ### Using the command line, python interpreter, and the NetworkWrangler Python module
@@ -51,6 +51,13 @@ This is so that Windows will know where Python is when you try to run it. To do 
 
 ```dosbatch
 C:\>set PATH=%PATH%;C:\Python27;C:\Python27\Scripts
+```
+
+Alternatively, you may want to use [conda](https://docs.conda.io/en/latest/) to setup a python environment. This is useful because it enables you to maintain multiple python environments and you don't need to worry about them interfering with each other.  To do this, install conda and then open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
+```dosbatch
+(base) PS C:\> conda create --name NetworkWrangler
+(base) PS C:\> conda activate NetworkWrangler
+(NetworkWrangler) PS C:\>
 ```
 
 #### Step 2: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
