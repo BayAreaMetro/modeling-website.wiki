@@ -80,6 +80,19 @@ This is required so python will know where *NetworkWrangler* is so that it can b
 C:\>set PYTHONPATH=%PYTHONPATH%;C:\Users\ftsang\Documents\GitHub\NetworkWrangler;C:\Users\ftsang\Documents\GitHub\NetworkWrangler\_static
 ```
 
+##### Conda option
+Alternatively, install the required packages and then the local version of _NetworkWrangler_ through `pip`:
+```dosbatch
+(NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\SimpleParse-2.2.2-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> pip install xlrd
+(NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> X:
+(NetworkWrangler) X:\> cd NetworkWrangler
+(NetworkWrangler) X:\NetworkWrangler>pip install -e .
+```
+
 ### Step 4: Run the python interpreter
 
 In your command prompt window, when you run the command of `python`, you'll enter into the *python interpreter*.  This means that subsequent commands are interpretted as lines of Python rather than as Windows DOS commands.  When you enter into the *python interpreter*, the command window should display a message about the version of your python and the prompt will change to be `>>>` instead of `[your current working directory]>`.
