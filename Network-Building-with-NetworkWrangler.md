@@ -59,9 +59,9 @@ Alternatively, you may want to use [conda](https://docs.conda.io/en/latest/) to 
 (base) PS C:\> conda create --name NetworkWrangler python=3.11
 (base) PS C:\> conda activate NetworkWrangler
 (NetworkWrangler) PS C:\>
-
-This will automatically put the environment's python into your PATH when you activate the environment.
 ```
+This will automatically put the environment's python into your PATH when you activate the environment.
+
 
 #### Step 2: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
