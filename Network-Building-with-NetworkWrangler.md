@@ -56,12 +56,11 @@ C:\>set PATH=%PATH%;C:\Python27;C:\Python27\Scripts
 
 Alternatively, you may want to use [conda](https://docs.conda.io/en/latest/) to setup a python environment. This is useful because it enables you to maintain multiple python environments and you don't need to worry about them interfering with each other.  To do this, install conda and then open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 ```dosbatch
-(base) PS C:\> conda create --name NetworkWrangler python=3.11
+(base) PS C:\> conda create --name NetworkWrangler python=3.10
 (base) PS C:\> conda activate NetworkWrangler
 (NetworkWrangler) PS C:\>
 ```
 This will automatically put the environment's python into your PATH when you activate the environment.
-
 
 #### Step 2: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
@@ -70,6 +69,8 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 ```dosbatch
 C:\>set PATH=%PATH%;C:\Program Files (x86)\Citilabs\CubeVoyager
 ```
+
+You can also do this in the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), which will make it persistent. Conda environments will inherit these as well.
 
 #### Step 3: Add the location of *NetworkWrangler* to your system's `PYTHONPATH` environment variable.
 
