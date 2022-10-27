@@ -62,6 +62,8 @@ In your Anaconda Powershell Prompt, activate your _NetworkWrangler_ environment 
 
 Note that several of these packages don't install smoothly on Windows from pypi, so we have found it useful to download the precompiled windows versions graciously created and posted at [[Christoph Gohlke's [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/)].  The following instructions install the required package, followed by installing _NetworkWrangler_ in [editable mode](https://pip.pypa.io/en/stable/cli/pip_install/#cmdoption-e).
 
+Note: Output has not been copied into the below example because it's long, but the `pip install` commands will result in output.
+
 ```dosbatch
 (NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp310-cp310-win_amd64.whl
 (NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp310-cp310-win_amd64.whl
