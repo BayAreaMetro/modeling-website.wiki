@@ -27,34 +27,21 @@ CONTENTS
 To build model networks, the following software needs to be installed on your computer.
 These instructions are written assuming installation on Windows (tested on Windows 10).
 
-* **Install [Python](https://www.python.org/downloads/)** if you don't already have it. [NetworkWrangler](https://github.com/BayAreaMetro/NetworkWrangler) should work with either Python 2 or Python 3.  You'll also need [pip](https://pypi.org/project/pip/) to help you to install python modules, but this should be [included](https://pip.pypa.io/en/stable/installing/) with Python 2 if your version is >= 2.7.9 and with Python 3 if your version >= 3.4.  We typically install the 64-bit version of python (not the 32-bit version) and install it in the root level (e.g. `C:\Python27` or `C:\Python35`). **Be sure to note where your Python is installed.**   Python is a fairly easy language to learn and there are some nice tutorials for Python online ([Python 2 tutorial](https://docs.python.org/2/tutorial/), [Python 3 tutorial](https://docs.python.org/3/tutorial/)) if you're unfamiliar with it.
-*	**Install [Citilabs Cube 6.4.4 or newer](http://www.citilabs.com/support/downloads/).** After installing when you run the application, you'll be asked where the license server is located -- there is a note in Lisa's office with this information.  Cube is typically installed in `C:\Program Files (x86)\Citilabs`, and `RUNTPP.EXE` is typically found in `C:\Program Files (x86)\Citilabs\CubeVoyager`.
+* **Install [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)** to manage your _NetworkWrangler_ python environment.
+* **Install [Citilabs Cube 6.4.4 or newer](http://www.citilabs.com/support/downloads/).** After installing when you run the application, you'll be asked where the license server is located -- there is a note in Lisa's office with this information.  Cube is typically installed in `C:\Program Files (x86)\Citilabs`, and `RUNTPP.EXE` is typically found in `C:\Program Files (x86)\Citilabs\CubeVoyager`.
 * **Install [Github Desktop](https://desktop.github.com/).**  You can use this for the next step, cloning *NetworkWrangler* from Github, and also for committing changes to the *NetworkWrangler* network configuration back to github.
 * **Clone [NetworkWrangler from Github](https://github.com/BayAreaMetro/NetworkWrangler)** and keep track of where you cloned it.  We typically clone it into our personal `Documents` folder or `Documents\GitHub`.  For example, Flavia's installation is in `C:\Users\ftsang\Documents\GitHub\NetworkWrangler`.
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
 * **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
 
+#### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
-### Using the command line, python interpreter, and the NetworkWrangler Python module
+This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed; it's most likely installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Add this to your `PATH` variable using the the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), since this will make it persistent in your environment across machine restarts, etc. Conda environments will inherit these environment variables as well.
 
-The next step is to test if you can import Wrangler. Open a command window, and type in the following DOS commands:
+### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
-#### Step 0: Open a Command Prompt window.
+Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
-To open a command prompt window, open `cmd.exe`, which comes with Windows.  
-
-I suggest right clicking the top bar of the window and selecting *Properties*, and updating the fonts and colors of the window since the defaults are hideous and hard to read.  *Lucida Console* is a much easier font to read.  You can also change the *Screen Buffer Size* (the Height will control how many lines you can scroll back and see as you do you work, so I usually make this large: 5000) and the *Window Size* here.  Changes you make here will be applied to subsequent command prompt windows you open, so these customizations will last.  See also: [How to make the command prompt look & work better](https://www.digitalcitizen.life/how-customize-command-prompt)
-
-#### Step 1: Add the location of `python.exe` and `pip.exe` to your system's `PATH` environment variable.
-
-This is so that Windows will know where Python is when you try to run it. To do so, you’ll need to know where your `python.exe` is installed.  For example, if your `python.exe` is installed in `C:\Python27`, type the command as below into your command prompt. If your `python.exe` is installed elsewhere, replace `C:\Python27` with your `python.exe` location.  It's also helpful to include the `Scripts` subdirectory of your python installation, since that's where [`pip.exe`](https://pypi.org/project/pip/) is located, which is used for installing python modules.
-
-```dosbatch
-C:\>set PATH=%PATH%;C:\Python27;C:\Python27\Scripts
-```
-##### Conda option
-
-Alternatively, you may want to use [conda](https://docs.conda.io/en/latest/) to setup a python environment. This is useful because it enables you to maintain multiple python environments and you don't need to worry about them interfering with each other.  To do this, install conda and then open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 ```dosbatch
 (base) PS C:\> conda create --name NetworkWrangler python=3.10
 (base) PS C:\> conda activate NetworkWrangler
@@ -62,15 +49,6 @@ Alternatively, you may want to use [conda](https://docs.conda.io/en/latest/) to 
 ```
 This will automatically put the environment's python into your PATH when you activate the environment.
 
-#### Step 2: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
-
-This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed. Below is an example command assuming `RUNTPP.EXE` is installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Adjust the command according to the location of your `RUNTPP.EXE`.
-
-```dosbatch
-C:\>set PATH=%PATH%;C:\Program Files (x86)\Citilabs\CubeVoyager
-```
-
-You can also do this in the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), which will make it persistent. Conda environments will inherit these as well.
 
 #### Step 3: Add the location of *NetworkWrangler* to your system's `PYTHONPATH` environment variable.
 
