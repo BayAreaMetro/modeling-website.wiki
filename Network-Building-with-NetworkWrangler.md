@@ -107,8 +107,8 @@ While in the python interpreter, try to import NetworkWrangler.  A successful im
 Python 3.10.6 | packaged by conda-forge | (main, Aug 22 2022, 20:29:51) [MSC v.1929 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import Wrangler
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\_static\\dataTable.pyc')
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\Wrangler\\TransitAssignmentData.pyc')
+Importing  E:\GitHub\NetworkWrangler\_static\dataTable.py
+Importing  e:\github\networkwrangler\Wrangler\TransitAssignmentData.py
 >>>
 ```
 
@@ -135,12 +135,13 @@ To resolve, quit the python interpreter and install the missing python module us
 
 Now that we can import *NetworkWrangler*, it's time to build a network!
 
-There are two network building scripts and they each have their own configuration.  The following documentation assumes you'll use your local [NetworkWrangler\scripts](https://github.com/BayAreaMetro/NetworkWrangler/tree/master/scripts) as your working directory, so navigate there in the command prompt:
+There are two network building scripts and they each have their own configuration.  The following documentation assumes you'll use your local [NetworkWrangler\scripts](https://github.com/BayAreaMetro/NetworkWrangler/tree/master/scripts) as your working directory, so navigate there in the Anaconda Powershell Prompt:
 
 ```dosbatch
-C:\>cd Users\lzorn\Documents\NetworkWrangler\scripts
-
-C:\Users\lzorn\Documents\NetworkWrangler\scripts>
+(NetworkWrangler) PS C:\>
+(NetworkWrangler) PS C:\>E:
+(NetworkWrangler) PS C:\>cd GitHub\NetworkWrangler\scripts
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler>
 ```
 
 ### Build a Future
