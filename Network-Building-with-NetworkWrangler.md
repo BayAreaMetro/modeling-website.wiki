@@ -34,7 +34,7 @@ These instructions are written assuming installation on Windows (tested on Windo
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
 * **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
 
-#### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
+### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
 This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed; it's most likely installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Add this to your `PATH` variable using the the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), since this will make it persistent in your environment across machine restarts, etc. Conda environments will inherit these environment variables as well.
 
@@ -49,26 +49,27 @@ Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler
 ```
 This will automatically put the environment's python into your PATH when you activate the environment.
 
+#### Step 3: Install the required python packages into your conda environment.
 
-#### Step 3: Add the location of *NetworkWrangler* to your system's `PYTHONPATH` environment variable.
+In your Anaconda Powershell Prompt, activate your _NetworkWrangler_ environment and then install the required packages through  `pip`. The required modules are:
+* [xlrd](https://pypi.org/project/xlrd/)
+* [SimpleParse](https://pypi.org/project/SimpleParse/)
+* [numpy](https://pypi.org/project/numpy/)
+* [pywin32](https://pypi.org/project/pywin32/)
+* [pandas](https://pandas.pydata.org)
 
-This is required so python will know where *NetworkWrangler* is so that it can be imported.  This is necessary for this module but not modules installed by *pip* because *NetworkWrangler* is not installed in the typical location for standard python modules (since it's our own custom python code rather than a module that has been released to the [Python Package Index](https://pypi.org/)). You’ll need to include both the root directory, `NetworkWrangler`, as well as the `_static_` subdirectory of `NetworkWrangler`. The examples below assume that GitHub repository is cloned into `C:\Users\ftsang\Documents\GitHub`; modify the path as appropriate for your installation of *NetworkWrangler*.
+Note that several of these packages don't install smoothly on Windows from pypi, so we have found it useful to download the precompiled windows versions graciously created and posted at [[Christoph Gohlke's [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/)].  The following instructions install the required package, followed by installing _NetworkWrangler_ in [editable mode](https://pip.pypa.io/en/stable/cli/pip_install/#cmdoption-e).
 
-```dosbatch
-C:\>set PYTHONPATH=%PYTHONPATH%;C:\Users\ftsang\Documents\GitHub\NetworkWrangler;C:\Users\ftsang\Documents\GitHub\NetworkWrangler\_static
-```
-
-##### Conda option
-Alternatively, install the required packages and then the local version of _NetworkWrangler_ through `pip`:
 ```dosbatch
 (NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp310-cp310-win_amd64.whl
 (NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp310-cp310-win_amd64.whl
 (NetworkWrangler) C:\> pip install M:\Software\Python\SimpleParse-2.2.2-cp310-cp310-win_amd64.whl
 (NetworkWrangler) C:\> pip install xlrd
 (NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp310-cp310-win_amd64.whl
-(NetworkWrangler) C:\> X:
-(NetworkWrangler) X:\> cd NetworkWrangler
-(NetworkWrangler) X:\NetworkWrangler>pip install -e .
+(NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
+(NetworkWrangler) C:\> E:
+(NetworkWrangler) E:\> cd GitHub\NetworkWrangler
+(NetworkWrangler) E:\GitHub\NetworkWrangler>pip install -e .
 ```
 
 ### Step 4: Run the python interpreter
