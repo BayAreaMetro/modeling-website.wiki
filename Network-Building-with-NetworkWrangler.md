@@ -11,7 +11,7 @@ CONTENTS
 
 1. [Setting it up for the first time](#Setting-it-up-for-the-first-time)
    1. [Software requirements](#software-requirements)
-   1. [Using the command line, python interpreter, and the NetworkWrangler Python module](#using-the-command-line-python-interpreter-and-the-networkwrangler-python-module)
+   1. [Installation](#installation)
 1. [Build a network](#build-a-network)
    1. [Build a Future](#build-a-future)
    1. [Build a Test Network](#build-a-test-network)
@@ -34,11 +34,13 @@ These instructions are written assuming installation on Windows (tested on Windo
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
 * **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
 
-### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
+### Installation
+
+#### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
 This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed; it's most likely installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Add this to your `PATH` variable using the the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), since this will make it persistent in your environment across machine restarts, etc. Conda environments will inherit these environment variables as well.
 
-### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
+#### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
 Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
@@ -72,17 +74,18 @@ Note that several of these packages don't install smoothly on Windows from pypi,
 (NetworkWrangler) E:\GitHub\NetworkWrangler>pip install -e .
 ```
 
-### Step 4: Run the python interpreter
+#### Step 4: Run the python interpreter
 
-In your command prompt window, when you run the command of `python`, you'll enter into the *python interpreter*.  This means that subsequent commands are interpretted as lines of Python rather than as Windows DOS commands.  When you enter into the *python interpreter*, the command window should display a message about the version of your python and the prompt will change to be `>>>` instead of `[your current working directory]>`.
+In your Anaconda Powershell Prompt window, when you run the command of `python`, you'll enter into the *python interpreter*.  This means that subsequent commands are interpretted as lines of Python rather than as Windows DOS commands.  When you enter into the *python interpreter*, the command window should display a message about the version of your python and the prompt will change to be `>>>` instead of `[your current working directory]>`.
 
 To exit the python interpreter, type the python command, `quit()`.
 
 **Note that python, unlike Windows DOS, is case-sensitive.**
 
 ```dosbatch
-C:\>python
-Python 2.7.8 (default, Jun 30 2014, 16:08:48) [MSC v.1500 64 bit (AMD64)] on win32
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler> rem Note we have activated the NetworkWrangler conda environment
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler> python
+Python 3.10.6 | packaged by conda-forge | (main, Aug 22 2022, 20:29:51) [MSC v.1929 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.
 >>> print("This is a python print command")
 This is a python print command
@@ -90,7 +93,7 @@ This is a python print command
 Type quit() to exit the python interpreter
 >>> quit()
 
-C:\>
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler>
 ```
 
 ### Step 5: Import the NetworkWrangler module into python.
@@ -98,8 +101,8 @@ C:\>
 While in the python interpreter, try to import NetworkWrangler.  A successful import will look like the following.
 
 ```dosbatch
-C:\>python
-Python 2.7.8 (default, Jun 30 2014, 16:08:48) [MSC v.1500 64 bit (AMD64)] on win32
+(NetworkWrangler) PS C:\>python
+Python 3.10.6 | packaged by conda-forge | (main, Aug 22 2022, 20:29:51) [MSC v.1929 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import Wrangler
 ('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\_static\\dataTable.pyc')
@@ -124,42 +127,7 @@ ImportError: No module named xlrd
 >>>
 ```
 
-To resolve, quit the python interpreter and install the missing python module using *pip*.  Then try again:
-
-```dosbatch
-C:\>python
-Python 2.7.8 (default, Jun 30 2014, 16:08:48) [MSC v.1500 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license" for more information.
->>> import Wrangler
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-  File "C:\Users\lzorn\Documents\NetworkWrangler\Wrangler\__init__.py", line 9, in <module>
-    from .TransitAssignmentData import TransitAssignmentData ##
-  File "C:\Users\lzorn\Documents\NetworkWrangler\Wrangler\TransitAssignmentData.py", line 5, in <module>
-    import csv,os,logging,string,sys,xlrd
-ImportError: No module named xlrd
->>> quit()
-
-C:\>pip install xlrd
-Collecting xlrd
-  Downloading https://files.pythonhosted.org/packages/07/e6/e95c4eec6221bfd8528bcc4ea252a850bffcc4be88ebc367e23a1a84b0bb/xlrd-1.1.0-py2.py3-none-any.whl (108kB)
-    100% |UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU| 112kB 656kB/s
-Installing collected packages: xlrd
-Successfully installed xlrd-1.1.0
-
-C:\>python
-Python 2.7.8 (default, Jun 30 2014, 16:08:48) [MSC v.1500 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license" for more information.
->>> import Wrangler
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\_static\\dataTable.pyc')
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\Wrangler\\TransitAssignmentData.pyc')
->>>
-```
-The required modules are:
-* [xlrd](https://pypi.org/project/xlrd/)
-* [SimpleParse](https://pypi.org/project/SimpleParse/)
-* [numpy](https://pypi.org/project/numpy/)
-* [pywin32](https://pypi.org/project/pywin32/)
+To resolve, quit the python interpreter and install the missing python module using *pip* and the instructions in Step 3. 
 
 ## Build a Network
 
