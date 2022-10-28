@@ -23,7 +23,8 @@ The following software are required to execute the MTC travel model.
 Paths are set in [SetPath.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/runtime/SetPath.bat)
 
 ### Citilabs Cube Voyager
-The travel model currently uses version 6.4.4 of [Citilabs](http://citilabs.com/) Cube software. The Cube software is used to build skims, manipulate networks, manipulate matrices, and perform assignments.
+The travel model currently uses version 6.4.5 of [Citilabs](http://citilabs.com/) Cube software. The Cube software is used to build skims, manipulate networks, manipulate matrices, and perform assignments.
+Note: before installing Cube, make sure that Microsoft .NET Framework 3.5 is installed/enabled.
 
 ### Citilabs Cube Cluster
 The Cube Cluster software allows for the Cube scripts to be multi-threaded. In the current approach, the travel model uses 48 computing nodes. However, the Cube scripts can be manipulated to use any number of computing nodes across any number of machines, provided each machine has, at a minimum, a Cube Voyager node license. Cube Cluster is not strictly necessary, as the Cube scripts can be modified to use only a single computing node. Such an approach would dramatically increase run times.
