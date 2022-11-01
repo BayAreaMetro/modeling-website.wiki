@@ -17,6 +17,11 @@ We have also successfully run the Travel Model on Amazon EC2 instances (hundreds
 * 40 vCPUs
 * Memory: 160GB RAM 
 
+## Configure the server machine
+1. Turn on "Network Discovery". Very it is successful by checking known network drives (e.g. M, L).
+2. Mount "mainmodelshare" to X: drive.
+3. Create a new network folder for model run.
+
 ## Software
 
 The following software are required to execute the MTC travel model.
