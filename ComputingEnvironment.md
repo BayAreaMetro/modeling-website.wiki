@@ -93,7 +93,7 @@ Some of these packages are pulled in by other packages. We typically use 64-bit 
 
 We typically run python from the Windows command line (See [How to Run a Python Script via a File or the Shell](https://www.pythoncentral.io/execute-python-script-file-shell/)).
 
-### New Python Setup for MTC modeling servers model3-a, model3-b:
+### Conda-based Python
 Starting from model3-a, model3-b, python environment and packages are managed using Anaconda.
 * Install Anaconda
 * Create a py2.7 environment
