@@ -22,7 +22,7 @@ We have also successfully run the Travel Model on Amazon EC2 instances (hundreds
 * Mount "mainmodelshare" to X: drive.
 * Create a new network folder for model run.
 
-For more details on configure the server machine, please refer to the documentation `M:\Software\set_up_VM_for_TM1.5_runs.docx
+For more details on configure the server machine, please refer to the documentation `M:\Software\set_up_VM_for_TM1.5_runs.docx`.
 
 ## Software
 
