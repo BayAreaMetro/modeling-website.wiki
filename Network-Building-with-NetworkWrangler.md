@@ -296,10 +296,12 @@ Roadway projects typically consist of one (or more) of the following actions:
 
 #### Adding a node
 
-When adding a node, it's good practice to check whether the node number is already in use and error if so; otherwise,
+When adding a node, it's important to do the following:
+* within apply.s, check whether the node number is already in use and error if so; otherwise,
 the project could be moving an existing node and creating an error.
+* add the new node number to the ledger of all nodes in Node Description.xls (This file is managed in the TM1 2015 Base Network repo https://github.com/BayAreaMetro/TM1_2015_Base_Network/blob/master/Node%20Description.xls)
 
-For example:
+Apply.s example:
 ```
 RUN PGM=NETWORK
   NETI[1] =FREEFLOW.BLD
@@ -312,7 +314,8 @@ RUN PGM=NETWORK
     IF (ni.2._PROJECT=='my_project')
       X        = ni.2.X
       Y        = ni.2.Y
-
+      
+      ; Is the node in freeflow.bld being moved?
       IF (NI.1.X <> 0)
         PRINT LIST="BAD node number: ",ni.2.N
         ABORT MSG="Node collision: node number already in use"
