@@ -63,7 +63,7 @@ rem for transitcrowding.py
 pip install simpledbf
 
 rem for RunResults.py
-pip install xlwings xlsxlwriter openpyxl
+pip install xlwings xlsxwriter openpyxl
 ```
 
 ### RuntimeConfiguration.py
