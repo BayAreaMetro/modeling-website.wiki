@@ -27,9 +27,44 @@ The <strong>RunModel.bat </strong>contains a list of MS-DOS instructions that co
 
 ### Verify and update paths in SetPath.bat
 
-Configuration specific to the locations of libraries and executables have been consolidated in the [ SetPath.bat](https://github.com/MetropolitanTransportationCommission/travel-model-one/blob/master/model-files/runtime/SetPath.bat) file.  The version on GitHub is the current version that we use.
+Configuration specific to the locations of libraries and executables have been consolidated in the [ SetPath.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/runtime/SetPath.bat) file.  The version on GitHub is the current version that we use.
 
 Note that the `TPP_PATH` includes the location that [Cube Voyager] is installed as well as the **VoyagerFileAPI**, which is a DLL library needed by the CTRAMP core so that its Matrix Manager can read Cube matrix files. 
+
+### Setup your python environment in Conda
+
+While there is an environment file for reference ([tm15-python310.yml](https://github.com/BayAreaMetro/travel-model-one/blob/master/tm15-python310.yml)), in practice, it doesn't work because python packages for windows don't tend to install well.  The following steps work for setting up an environment (as of 2022-11-30 on Windows 10.
+
+```bat
+conda create --name tm15-python310 python=3.10
+conda activate tm15-python310
+
+rem install packages for NetworkWrangler 
+rem https://github.com/BayAreaMetro/modeling-website/wiki/Network-Building-with-NetworkWrangler#step-3-install-the-required-python-packages-into-your-conda-environment
+pip install M:\Software\Python\SimpleParse-2.2.2-cp310-cp310-win_amd64.whl 
+pip install M:\Software\Python\pywin32-304.0-cp310-cp310-win_amd64.whl 
+pip install M:\Software\Python\pandas-1.4.3-cp310-cp310-win_amd64.whl
+pip install xlrd
+
+rem install NetworkWrangler (ran `git pull` in here to make sure it's up to date)
+cd C:\Users\mtcpb\Documents\GitHub\NetworkWrangler
+pip install -e .
+
+rem for notify-slack
+pip install requests
+
+rem for RuntimeConfiguration.py
+pip install xlwt xlutils
+
+rem for csvToDbf.py
+pip install dbfpy3
+
+rem for transitcrowding.py
+pip install simpledbf
+
+rem for RunResults.py
+pip install xlwings xlsxlwriter openpyxl
+```
 
 ### RuntimeConfiguration.py
 
