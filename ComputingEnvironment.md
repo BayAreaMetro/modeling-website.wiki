@@ -55,7 +55,7 @@ The CT-RAMP software allows discrete choice models to be specified via so-called
 
 ### Python
 
-[Python](https://www.python.org/)(64-bit) is used to execute a variety of scripts throughout the model run.  See the section, [Setup your python environment in Conda](https://github.com/BayAreaMetro/modeling-website/wiki/SetupConfiguration#setup-your-python-environment-in-conda) in the SetupConfiguration page of the UsersGuide.
+[Python](https://www.python.org/)(64-bit) is used to execute a variety of scripts throughout the model run.  See the section, [Setup your python environment in Conda](https://github.com/BayAreaMetro/modeling-website/wiki/SetupConfiguration#setup-your-python-environment-in-conda), in the [SetupConfiguration](SetupConfiguration) page of the [UsersGuide](UsersGuide).
 
 ### R
 
