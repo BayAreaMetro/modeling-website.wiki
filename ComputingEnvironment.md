@@ -18,7 +18,7 @@ We have also successfully run the Travel Model on Amazon EC2 instances (hundreds
 * Memory: 160GB RAM 
 
 ## Configure the server machine
-* Turn on "Network Discovery". Very it is successful by checking known network drives (e.g. M, L).
+* Turn on "Network Discovery". Verify it is successful by checking known network drives (e.g. M, L).
 * Mount "mainmodelshare" to X: drive.
 * Create a new network folder for model run.
 
@@ -30,7 +30,7 @@ The following software are required to execute the MTC travel model.
 Paths are set in [SetPath.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/runtime/SetPath.bat)
 
 ### Citilabs Cube Voyager
-The travel model currently uses version 6.4.5 of [Citilabs](http://citilabs.com/) Cube software. The Cube software is used to build skims, manipulate networks, manipulate matrices, and perform assignments.
+The travel model currently uses version 6.4.5 of [Bentley](https://www.bentley.com/software/cube/) Cube software. Cube is used to build skims, manipulate networks, manipulate matrices, and perform assignments.
 Note: before installing Cube, make sure that Microsoft .NET Framework 3.5 is installed/enabled.
 
 ### Cube Voyager File API
@@ -55,82 +55,7 @@ The CT-RAMP software allows discrete choice models to be specified via so-called
 
 ### Python
 
-[Python 2.7](https://www.python.org/)(64-bit) is used to execute a variety of utility scripts.  The following python modules are installed on MTC modeling servers (model2-a/b/c/d):
-
-```bat
-E:\Model2D-Share\Projects>pip lis
-Package         Version
---------------- ----------------
-certifi         2019.11.28
-chardet         3.0.4
-DataExtract     8300.15.308.1149
-dbfpy           2.3.1
-idna            2.9
-numpy           1.15.4+mkl
-pandas          0.24.1
-pip             10.0.1
-PySAL           1.11.0
-python-dateutil 2.8.0
-pytz            2015.4
-pywin32         224
-requests        2.23.0
-rpy2            2.7.4
-Rtree           0.8.3
-scipy           0.17.0
-setuptools      16.0
-Shapely         1.5.16
-SimpleParse     2.2.0
-singledispatch  3.4.0.3
-six             1.9.0
-TableauSDK      10200.17.328.755
-urllib3         1.25.8
-xlrd            0.9.3
-XlsxWriter      0.7.7
-xlutils         1.7.1
-xlwt            1.0.0
-```
-Some of these packages are pulled in by other packages. We typically use 64-bit python 2.7. In order to install the required python packages, we recommend downloading the versions compiled for Windows from [Christoph Gohlke's Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/).  These modules are downloadable as .whl files, which are installable using the [pip](https://pip.pypa.io/en/stable/installing/) command.  Note that you'll want to download the appropriate .whl file for your python installation. So if you're using 64-bit python 2.7, you'd want to install the .whl file that includes the string `cp27 `for python 2.7, and the string `win_amd64` for 64-bit.  You may need to [install the module as an administrator](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/).
-
-We typically run python from the Windows command line (See [How to Run a Python Script via a File or the Shell](https://www.pythoncentral.io/execute-python-script-file-shell/)).
-
-### Conda-based Python
-Starting from model3-a, model3-b, python environment and packages are managed using Anaconda.
-* Install Anaconda
-* Create a py2.7 environment
-* Install the following packages:
-```
-Package         Version
---------------- ----------------
-certifi         2019.11.28
-pip             10.0.1
-setuptools      16.0
-chardet         3.0.4
-dbfpy           2.3.1
-idna            2.9
-numpy           1.15.4+mkl-cp27
-pandas          0.24.1-cp27
-pysal           1.11.0
-python-dateutil 2.8.0
-pytz            2015.4
-pywin32         224
-requests        2.23.0
-rpy2            2.7.4
-Rtree           0.8.3
-scipy           0.17.0-cp27
-Shapely         1.5.16-cp27
-SimpleParse     2.2.0
-singledispatch  3.4.0.3
-six             1.9.0
-urllib3         1.25.8
-xlrd            0.9.3
-XlsxWriter      0.7.7
-xlutils         1.7.1
-xlwt            1.0.0
-simpledbf       0.2.6
-xlwings         0.16.6
-TableauSDK      10200.17.0328.0755
-```
-For additional machine setups, please refer to the documentation `M:\Software\set_up_VM_for_TM1.5_runs.docx` and `M:\Software\Anaconda\tm15_python27_conda_env.md`.
+[Python](https://www.python.org/)(64-bit) is used to execute a variety of scripts throughout the model run.  See the section, [Setup your python environment in Conda](https://github.com/BayAreaMetro/modeling-website/wiki/SetupConfiguration#setup-your-python-environment-in-conda) in the SetupConfiguration page of the UsersGuide.
 
 ### R
 
@@ -253,4 +178,4 @@ Clone [NetworkWrangler repo](https://github.com/BayAreaMetro/NetworkWrangler).
 
 ### Additional Notes
 * For additional machine setups, please refer to the documentation `M:\Software\set_up_VM_for_TM1.5_runs.docx`.
-* MTC modeling staff typically use the one of the SetupModel scripts (e.g. [SetUpModel_PBA50.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/SetUpModel_PBA50.bat)) to copy required model inputs/code into place onto the modeling machines. This is optional, but we find it helps us to reduce errors and to verify that the model run was setup correctly so we prefer it over manual copying/setup.
+* MTC modeling staff typically use the one of the SetupModel scripts (e.g., [SetUpModel_PBA50.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/SetUpModel_PBA50.bat)) to copy required model inputs/code into place onto the modeling machines. This is optional, but we find it helps us to reduce errors and to verify that the model run was setup correctly so we prefer it over manual copying/setup.
