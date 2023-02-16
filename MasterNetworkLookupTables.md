@@ -52,7 +52,6 @@ Definition of variables included in the master network.
 | 10 | Code specific to the San Francisco Congestion Pricing (Cordon Toll) | [2025](https://archive.sfcta.org/sites/default/files/content/Planning/CongestionPricingFeasibilityStudy/PDFs/MAPS_study_final_lo_res.pdf) | 2015 Base |
 | 11 | Code specific to Oakland Congestion Pricing (Cordon Toll) | N/A | NGFS |
 | 12| Code specific to San Jose Congestion Pricing (Cordon Toll) | N/A | NGFS |
-
 | 13 and higher | Codes specific to high-occupancy toll (HOT) roadway segments and/or cordon tolls | | |
 | 231 | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) - SR237 - US101 Interchange to I-880 Interchange - EB | Mar 2012 | 2015 Base |
 | 232 | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) - SR237 - US101 Interchange to I-880 Interchange - WB | Mar 2012 | 2015 Base |
