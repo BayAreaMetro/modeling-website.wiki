@@ -50,7 +50,10 @@ Definition of variables included in the master network.
 | 8 | Code specific to the Antioch Bridge | [1978](https://en.wikipedia.org/wiki/Antioch_Bridge#Historical_toll_rates) | 2015 Base |
 | 9 | Code specific to the Treasure Island Congestion Pricing | [2035](https://app.asana.com/0/741988522701299/928782229623106) | 2015 Base |
 | 10 | Code specific to the San Francisco Congestion Pricing (Cordon Toll) | [2025](https://archive.sfcta.org/sites/default/files/content/Planning/CongestionPricingFeasibilityStudy/PDFs/MAPS_study_final_lo_res.pdf) | 2015 Base |
-| 11 and higher | Codes specific to high-occupancy toll (HOT) roadway segments and/or cordon tolls | | |
+| 11 | Code specific to Oakland Congestion Pricing (Cordon Toll) | N/A | NGFS |
+| 12| Code specific to San Jose Congestion Pricing (Cordon Toll) | N/A | NGFS |
+
+| 13 and higher | Codes specific to high-occupancy toll (HOT) roadway segments and/or cordon tolls | | |
 | 231 | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) - SR237 - US101 Interchange to I-880 Interchange - EB | Mar 2012 | 2015 Base |
 | 232 | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) - SR237 - US101 Interchange to I-880 Interchange - WB | Mar 2012 | 2015 Base |
 | 690 | [I-680 Sunol Express Lane](https://511.org/driving/express-lanes/i-680-sunol-express-lane) - I-680 ALA - SCL County Line to SR84 - SB | Sep 2010 | 2015 Base |
