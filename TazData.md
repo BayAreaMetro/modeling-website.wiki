@@ -48,6 +48,10 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 | HHLDS | Repeat of the TOTHH variable with a different name for software compatibility | Integer, 0 and up |   |
 | SFTAZ | Repeat of the ZONE variable with a different name for software compatibility | Integer, 1 to 1454 |   |
 | GQPOP | Population living in non-institutional group quarters rather than households | Integer, 0 and up |   |
+| CORDON | Cordon toll zone, > 0 if the TAZ is within a cordon, and 0 if it's not. See [Implement means-based cordon discounts (for tolls and transit fares)](https://github.com/BayAreaMetro/travel-model-one/pull/55) | Integer, 0 and up | |
+| CORDONCOST | Cost for that cordon toll zone (year 2000 cents). See [Implement means-based cordon discounts (for tolls and transit fares)](https://github.com/BayAreaMetro/travel-model-one/pull/55) | Integer, 0 and up | |
+
+
 
 
 ## TAZ1454 by county
