@@ -146,7 +146,7 @@ There are two network building scripts and they each have their own configuratio
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler>
 ```
 
-### Build a Network
+### Build the Blueprint Networks
 
 There are a number of network build scripts:
 * [build_network_mtc_futures.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) - The futures network script and [configuration](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py) exists to build the networks for each of the [three Horizon futures](https://mtc.ca.gov/sites/default/files/Horizon-Futures_Shortlist.pdf).
