@@ -148,11 +148,12 @@ There are two network building scripts and they each have their own configuratio
 
 ### Build the Blueprint Networks
 
-There are a number of network build scripts:
-* [build_network_mtc_futures.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) - The futures network script and [configuration](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py) exists to build the networks for each of the [three Horizon futures](https://mtc.ca.gov/sites/default/files/Horizon-Futures_Shortlist.pdf).
-* [build_network_mtc_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_blueprint.py) - This script builds the PBA50 Blueprint networks, including the Baseline, Blueprint, EIR Alt1 and EIR Alt2 scenarios. It's also used to create other networks that are based on the Blueprint scenario, such as the Next Gen Freeway No Project network. The network specification used with this script is [net_spec_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py).
-* [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) is the generic version of building a network, so it's used for other network specs, such as [net_spec_NGF.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_NGF.py), etc.
-* [build_network_mtc_add_project.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_add_project.py) is the script to apply 1 or more (but a small number) of projects to a network. For example, this is used to build Project Performance Assessment networks, adding networks on top of the baseline.
+There are a number of network build scripts.  Note that each of these take different arguments; run the script with `--help` to see the script usage documentation.
+
+* [`build_network_mtc_futures.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) - The futures network script and [configuration](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py) exists to build the networks for each of the [three Horizon futures](https://mtc.ca.gov/sites/default/files/Horizon-Futures_Shortlist.pdf).
+* [`build_network_mtc_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_blueprint.py) - This script builds the PBA50 Blueprint networks, including the Baseline, Blueprint, EIR Alt1 and EIR Alt2 scenarios. It's also used to create other networks that are based on the Blueprint scenario, such as the Next Gen Freeway No Project network. The network specification used with this script is [`net_spec_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py).
+* [`build_network_mtc.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) is the generic version of building a network, so it's used for other network specs, such as [`net_spec_NGF.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_NGF.py), etc.
+* [`build_network_mtc_add_project.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_add_project.py) is the script to apply 1 or more (but a small number) of projects to a network. For example, this is used to build Project Performance Assessment networks, adding networks on top of the baseline.
 
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
 
@@ -160,7 +161,7 @@ There are a number of network build scripts:
 To build the Blueprint network series, run:
 
 ```dosbatch
-E:\GitHub\NetworkWrangler\scripts>python build_network_mtc_blueprint.py .\net_spec_blueprint.py Blueprint
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts>python build_network_mtc_blueprint.py .\net_spec_blueprint.py Blueprint
 Importing  E:\GitHub\NetworkWrangler\_static\dataTable.py
 Importing  e:\github\networkwrangler\Wrangler\TransitAssignmentData.py
 WranglerLogger: DEBUG    Args: Namespace(configword=None, model_type='TravelModelOne', base_network=None, continue_on_warning=True, skip_precheck_requirements=True, restart_year=None, restart_mode=None, create_project_diffs=True, net_spec='.\\net_spec_blueprint.py', netvariant='Blueprint')
@@ -171,7 +172,7 @@ WranglerLogger: INFO     Removing 2025 hwy {'name': 'EIR2_Val_Link_ExpressBus', 
 
 WranglerLogger: INFO
 WranglerLogger: DEBUG    Successfully completed running E:\GitHub\NetworkWrangler\scripts\build_network_mtc_blueprint.py
-E:\GitHub\NetworkWrangler\scripts>dir .\BlueprintNetworks\
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts>dir .\BlueprintNetworks\
 
 
     Directory: E:\GitHub\NetworkWrangler\scripts\BlueprintNetworks
@@ -201,12 +202,12 @@ The test network script and configuration are very similar, but they exist as a 
 
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingTestNetwork.png|alt=Building a Test Network]]
 
-The network building script is [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) and its configuration is [net_spec_test.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py).
+The generic network building script is [`build_network_mtc.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) and its configuration is [net_spec_test.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py).
 
-Similar to above, in order to use the script, you will need to set the [`PIVOT_DIR` location](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py#L18) to point to the location of the 2015 base network inputs which should be available via Box Drive. 
+Similar to above, in order to use the script, you will need to set the [`PIVOT_DIR` location](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py#L18) to point to the location of the 2015 base network inputs.
 
 ```dosbatch
-E:\GitHub\NetworkWrangler\scripts> python build_network_mtc.py test_network net_spec_test.py
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> python build_network_mtc.py test_network net_spec_test.py
 Importing  E:\GitHub\NetworkWrangler\_static\dataTable.py
 Importing  e:\github\networkwrangler\Wrangler\TransitAssignmentData.py
 WranglerLogger: DEBUG    Using tier network M:\\Application\\Model One\\Networks\\TM1_2015_Base_Network\hwy\freeflow.net
@@ -218,7 +219,7 @@ WranglerLogger: INFO     Building 2050 trn networks
 WranglerLogger: INFO     No applied projects for this year -- skipping output
 WranglerLogger: DEBUG    Successfully completed running E:\GitHub\NetworkWrangler\scripts\build_network_mtc.py
 
-E:\GitHub\NetworkWrangler\scripts> dir .\Test_Scenario_network_2020\
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> dir .\Test_Scenario_network_2020\
 
 
     Directory: E:\GitHub\NetworkWrangler\scripts\Test_Scenario_network_2020
