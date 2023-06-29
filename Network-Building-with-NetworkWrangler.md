@@ -60,6 +60,8 @@ In your Anaconda Powershell Prompt, activate your _NetworkWrangler_ environment 
 * [pywin32](https://pypi.org/project/pywin32/)
 * [pandas](https://pandas.pydata.org)
 
+In some cases, additional packages are required.  For example, some network projects require [geopandas](https://pypi.org/project/geopandas/) and its dependencies. Also, when the [`--create_project_diffs`](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L374) argument is used, both [geopandas](https://pypi.org/project/geopandas/) and [arcpy](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) are required.
+
 Note that several of these packages don't install smoothly on Windows from pypi, so we have found it useful to download the precompiled windows versions graciously created and posted at [[Christoph Gohlke's [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/)].  The following instructions install the required package, followed by installing _NetworkWrangler_ in [editable mode](https://pip.pypa.io/en/stable/cli/pip_install/#cmdoption-e).
 
 Note: Output has not been copied into the below example because it's long, but the `pip install` commands will result in output.
@@ -144,49 +146,54 @@ There are two network building scripts and they each have their own configuratio
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler>
 ```
 
-### Build a Future
+### Build a Network
 
-The futures network script and configuration exists to build the networks for each of the [three Horizon futures](https://mtc.ca.gov/sites/default/files/Horizon-Futures_Shortlist.pdf).  The network building script is [build_network_mtc_futures.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) and its configuration is [net_spec_futures_round1.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py).
+There are a number of network build scripts:
+* [build_network_mtc_futures.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) - The futures network script and [configuration](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py) exists to build the networks for each of the [three Horizon futures](https://mtc.ca.gov/sites/default/files/Horizon-Futures_Shortlist.pdf).
+* [build_network_mtc_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_blueprint.py) - This script builds the PBA50 Blueprint networks, including the Baseline, Blueprint, EIR Alt1 and EIR Alt2 scenarios. It's also used to create other networks that are based on the Blueprint scenario, such as the Next Gen Freeway No Project network. The network specification used with this script is [net_spec_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py).
+* [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) is the generic version of building a network, so it's used for other network specs, such as [net_spec_NGF.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_NGF.py), etc.
+* [build_network_mtc_add_project.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_add_project.py) is the script to apply 1 or more (but a small number) of projects to a network. For example, this is used to build Project Performance Assessment networks, adding networks on top of the baseline.
 
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
 
-~~In order to use the script, you will need to set the `PIVOT_DIR` (which is the base network dir) to point to the location of the 2015 base network inputs which should be available via Box Drive.  For example, the location of my inputs are [committed into the network config](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py#L14), but yours may vary depending on which directory is at your top Box level.~~
 
-```python
-PIVOT_DIR = os.path.join(os.environ["USERPROFILE"], "Box","Modeling and Surveys","Development","Travel Model Two Development","Model Inputs","2015_revised_mazs")
-```
-
-To build a Futures network series, run:
+To build the Blueprint network series, run:
 
 ```dosbatch
-C:\Users\lzorn\Documents\NetworkWrangler\scripts>python build_network_mtc_futures.py net_spec_futures_round1.py CleanAndGreen
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\_static\\dataTable.pyc')
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\Wrangler\\TransitAssignmentData.pyc')
-Network Specification: build_network_mtc_futures.py
-WranglerLogger: DEBUG    Using tier network C:\Users\lzorn\Box\Modeling and Surveys\Development\Travel Model Two Development\Model Inputs\2015_revised_mazs\hwy\FREEFLOW.net
-WranglerLogger: DEBUG    convertLineData: PROGRAM: PT
+E:\GitHub\NetworkWrangler\scripts>python build_network_mtc_blueprint.py .\net_spec_blueprint.py Blueprint
+Importing  E:\GitHub\NetworkWrangler\_static\dataTable.py
+Importing  e:\github\networkwrangler\Wrangler\TransitAssignmentData.py
+WranglerLogger: DEBUG    Args: Namespace(configword=None, model_type='TravelModelOne', base_network=None, continue_on_warning=True, skip_precheck_requirements=True, restart_year=None, restart_mode=None, create_project_diffs=True, net_spec='.\\net_spec_blueprint.py', netvariant='Blueprint')
+WranglerLogger: INFO     Removing 2025 hwy {'name': 'EIR2_ReXBlue', 'variants_include': ['Alt2']}
+WranglerLogger: INFO     Removing 2025 hwy {'name': 'EIR2_Val_Link_ExpressBus', 'variants_include': ['Alt2']}
 
 [lots of output omitted]
 
-WranglerLogger: DEBUG    Successfully completed running C:\Users\lzorn\Documents\NetworkWrangler\scripts\scratch\build_network_mtc_futures.py
+WranglerLogger: INFO
+WranglerLogger: DEBUG    Successfully completed running E:\GitHub\NetworkWrangler\scripts\build_network_mtc_blueprint.py
+E:\GitHub\NetworkWrangler\scripts>dir .\BlueprintNetworks\
 
-C:\Users\lzorn\Documents\NetworkWrangler\scripts>dir CleanAndGreen
- Volume in drive C has no label.
- Volume Serial Number is E89B-14C9
 
- Directory of C:\Users\lzorn\Documents\NetworkWrangler\scripts\CleanAndGreen
+    Directory: E:\GitHub\NetworkWrangler\scripts\BlueprintNetworks
 
-09/18/2018  06:40 PM    <DIR>          .
-09/18/2018  06:40 PM    <DIR>          ..
-09/18/2018  06:40 PM    <DIR>          network_2015
-09/18/2018  06:40 PM    <DIR>          network_2045
-               0 File(s)              0 bytes
-               4 Dir(s)  104,776,904,704 bytes free
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          6/1/2023  10:02 AM                net_2015_Blueprint
+d-----          6/1/2023  10:14 AM                net_2020_Blueprint
+d-----          6/1/2023  10:30 AM                net_2025_Blueprint
+d-----          6/1/2023  10:40 AM                net_2030_Blueprint
+d-----          6/1/2023  10:46 AM                net_2035_Blueprint
+d-----          6/1/2023  10:56 AM                net_2040_Blueprint
+d-----          6/1/2023  11:00 AM                net_2045_Blueprint
+d-----          6/1/2023  11:05 AM                net_2050_Blueprint
+-a----          6/1/2023  11:05 AM        4006311 buildnetwork_Blueprint_Blueprint_2023Jun01.100121.debug.LOG
+-a----          6/1/2023  11:05 AM         115997 buildnetwork_Blueprint_Blueprint_2023Jun01.100121.info.LOG
 ```
 
-This creates the 2015 network (really just a copy of the base) and the 2045 network, which has 1 foot of Sea Level Rise.  As we create projects, those will get added to the [network configuration's `NETWORK_PROJECTS`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_futures_round1.py#L29) based on the project's opening year, and more intermediate year networks will get created; the script does not create an intermediate year network unless a project has been applied.
+This creates the 2015 network and applies the 2015 projects, and outputs that network; it then applies the 2020 projects and outputs that network, etc. The script does not create an intermediate year network unless a new project has been applied.
 
-Each time a build network python script is run, a "scratch" folder is created to house copies of the repositories for each network project included in the accompanying netspec file. If you are running several iterations of the build network script, you should regularly delete the "scratch" folder to save space on your local drive and avoid potential errors. 
+Each time a build network python script is run, a `scratch` folder is created to house copies of the repositories for each network project included in the accompanying netspec file. If you are running several iterations of the build network script, you should regularly delete the "scratch" folder to save space on your local drive and avoid potential errors. 
 
 ### Build a Test Network
 
@@ -199,26 +206,28 @@ The network building script is [build_network_mtc.py](https://github.com/BayArea
 Similar to above, in order to use the script, you will need to set the [`PIVOT_DIR` location](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py#L18) to point to the location of the 2015 base network inputs which should be available via Box Drive. 
 
 ```dosbatch
-C:\Users\lzorn\Documents\NetworkWrangler\scripts>python build_network_mtc.py net_spec_test.py
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\_static\\dataTable.pyc')
-('Importing ', 'C:\\Users\\lzorn\\Documents\\NetworkWrangler\\Wrangler\\TransitAssignmentData.pyc')
-Network Specification: build_network_mtc.py
-WranglerLogger: DEBUG    Using tier network C:\Users\lzorn\Box\Modeling and Surveys\Development\Travel Model Two Development\Model Inputs\2015_revised_mazs\hwy\FREEFLOW.net
-WranglerLogger: DEBUG    convertLineData: PROGRAM: PT
+E:\GitHub\NetworkWrangler\scripts> python build_network_mtc.py test_network net_spec_test.py
+Importing  E:\GitHub\NetworkWrangler\_static\dataTable.py
+Importing  e:\github\networkwrangler\Wrangler\TransitAssignmentData.py
+WranglerLogger: DEBUG    Using tier network M:\\Application\\Model One\\Networks\\TM1_2015_Base_Network\hwy\freeflow.net
+WranglerLogger: INFO     Reading M:\\Application\\Model One\\Networks\\TM1_2015_Base_Network\trn\transit_lines\Transit_Lines.block
 
 [lots of output omitted]
 
-WranglerLogger: DEBUG    Successfully completed running C:\Users\lzorn\Documents\NetworkWrangler\scripts\scratch\build_network_mtc.py
+WranglerLogger: INFO     Building 2050 trn networks
+WranglerLogger: INFO     No applied projects for this year -- skipping output
+WranglerLogger: DEBUG    Successfully completed running E:\GitHub\NetworkWrangler\scripts\build_network_mtc.py
 
-C:\Users\lzorn\Documents\NetworkWrangler\scripts>dir Test_Scenario_network*
- Volume in drive C has no label.
- Volume Serial Number is E89B-14C9
+E:\GitHub\NetworkWrangler\scripts> dir .\Test_Scenario_network_2020\
 
- Directory of C:\Users\lzorn\Documents\NetworkWrangler\scripts
 
-08/22/2018  03:32 PM    <DIR>          Test_Scenario_network_2020
-               0 File(s)              0 bytes
-               1 Dir(s)  104,662,265,856 bytes free
+    Directory: E:\GitHub\NetworkWrangler\scripts\Test_Scenario_network_2020
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         6/29/2023  11:05 AM                hwy
+d-----         6/29/2023  11:05 AM                trn
 ```
 
 ### Congratulations!  This is the checkpoint for our **NetworkWrangler Workshop Part 2**!
@@ -227,7 +236,7 @@ C:\Users\lzorn\Documents\NetworkWrangler\scripts>dir Test_Scenario_network*
 
 ## Coding a Project
 
-Network projects are coded as folders within **`M:\Application\Model One\NetworkProjects`** (configured in [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py#L56) and [build_network_mtc_futures.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py#L53)).  Each project or folder is a [local Git repository](https://www.intertech.com/Blog/introduction-to-git-concepts/) (that will not be attached to a remote repository -- so it will be standalone).  
+Network projects are coded as folders within **`M:\Application\Model One\NetworkProjects`** (configured in [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py#L56) and [build_network_mtc_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L386).  Each project or folder is a [local Git repository](https://www.intertech.com/Blog/introduction-to-git-concepts/) (that will not be attached to a remote repository -- so it will be standalone).  
 
 ### Step 1: Create project folder
 
