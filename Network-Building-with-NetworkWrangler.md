@@ -155,6 +155,20 @@ There are a number of network build scripts.  Note that each of these take diffe
 * [`build_network_mtc.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py) is the generic version of building a network, so it's used for other network specs, such as [`net_spec_NGF.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_NGF.py), etc.
 * [`build_network_mtc_add_project.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_add_project.py) is the script to apply 1 or more (but a small number) of projects to a network. For example, this is used to build Project Performance Assessment networks, adding networks on top of the baseline.
 
+#### Environment
+
+For [`build_network_mtc_futures.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) and [`build_network_mtc_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_blueprint.py), two environment variables are required: **TM1_2015_Base_Network** and **TM1_NetworkProjects**.
+
+```dosbatch
+:: Set this to the location where the 2015 base network is cloned from https://github.com/BayAreaMetro/TM1_2015_Base_Network
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_2015_Base_Network=M:\Application\Model One\Networks\TM1_2015_Base_Network"
+To make your changes take effect please reactivate your environment
+:: Set this to your BOX path where the TM1_NetworkProjects are located (https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x)
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=E:\Box\Modeling and Surveys\TM1_NetworkProjects"
+To make your changes take effect please reactivate your environment
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
+```
+
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
 
 
