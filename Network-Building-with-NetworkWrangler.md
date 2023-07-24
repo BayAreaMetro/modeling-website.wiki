@@ -45,7 +45,7 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
 ```dosbatch
-(base) PS C:\> conda create --name NetworkWrangler python=3.10
+(base) PS C:\> conda create --name NetworkWrangler python=3.9
 (base) PS C:\> conda activate NetworkWrangler
 (NetworkWrangler) PS C:\>
 ```
@@ -67,11 +67,13 @@ Note that several of these packages don't install smoothly on Windows from pypi,
 Note: Output has not been copied into the below example because it's long, but the `pip install` commands will result in output.
 
 ```dosbatch
-(NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp310-cp310-win_amd64.whl
-(NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp310-cp310-win_amd64.whl
-(NetworkWrangler) C:\> pip install M:\Software\Python\SimpleParse-2.2.2-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp39-cp39-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp39-cp39-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\SimpleParse-2.2.2-cp39-cp39-win_amd64.whl
 (NetworkWrangler) C:\> pip install xlrd
-(NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp310-cp310-win_amd64.whl
+(NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp39-cp39-win_amd64.whl
+(NetworkWrangler) C:\> pip install geopandas
+(NetworkWrangler) C:\> conda install arcpy=3.1 -c esri
 (NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
 (NetworkWrangler) C:\> E:
 (NetworkWrangler) E:\> cd GitHub\NetworkWrangler
