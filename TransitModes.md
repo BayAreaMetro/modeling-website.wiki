@@ -66,8 +66,8 @@ A complete list of transit modes.
 | Regional Express ReX Express Routes (PPA Project) - Express | 98 | Express |   |
 | East Bay Ferries | 100 | Ferry |   |
 | Golden Gate Ferry - Larkspur | 101 | Ferry |   |
-| Golden Gate Ferry - Sausalito | 102 | Ferry |   |
-| Tiburon Ferry | 103 | Ferry |   |
+| Golden Gate Ferry - Sausalito, Tiburon | 102 | Ferry |   |
+| Blue & Gold Ferry and Angel Island Tiburon Ferry | 103 | Ferry |   |
 | Vallejo Baylink Ferry | 104 | Ferry |   |
 | South San Francisco Ferry | 105 | Ferry |   |
 | Regional Hovercraft (PPA) | 106 | Ferry | PPA 2019 |
