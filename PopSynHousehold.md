@@ -16,14 +16,14 @@ The population synthesizer generates this household file and a [person file](Pop
 | HHT | Household/family type | Integer, 1 - family household: married-couple; 2 - family household: male householder, no wife present; 3 - family household: female householder, no husband present; 4 - non-family household: male householder living alone; 5 - non-family household: male householder, not living alone; 6 - non-family household female householder, living alone; 7 - non-family household: female householder, not living alone |   |
 | VEHICL | Number of vehicles available | Integer, 1 - one vehicle; 2 - two vehicles; 3 - three vehicles; 4 - four vehicles; 5 - five vehicles; 6 - six or more vehicles |   |
 | hinccat1 | Household income categorization number 1 | Integer, 1 - 0 to 20k(-); 2 - 20 to 50k; 3 - 50 to 100k; 4 - more than 100k |   |
-
+| UNITTYPE | Housing unit type, from `TYPEHUGQ` in PUMS | Integer, 1 - household in housing unit, 3 - household in Non-institutional group quarters | |
 ### Included in Travel Model 1.0 Files (Dropped from Travel Model 1.5 Files)
 
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |--------|--------------|---------|----------------------|
 | SERIALNO | PUMA serial number | Long integer, any value |   |
 | PUMA5 | PUMA geography from which the drawn household is from (not the PUMA where the household is placed) | Four-digit integer |   |
-| UNITTYPE | Housing unit type | Integer, 0 - housing unit; 1 - institutional group quarters; 2 - non-institutional group quarters |   |
+| UNITTYPE (previous version) | Housing unit type | Integer, 0 - housing unit; 1 - institutional group quarters; 2 - non-institutional group quarters |   |
 | NOC | Number of own children under 18 years in household | Integer, 0 and up |   |
 | BLDGSZ | Building size | Integer, 1 - mobile home; 2 - one-family house detached from any other house; 3 - one-family house attached to one or more houses; 4 - a building with 2 apartments; 5 - a building with 3 or 4 apartments; 6 - a building with 5 to 0 apartments; 7 - a building with 10 to 19 apartments; 8 - a building with 20 to 49 apartments; 9 - a building with 50 or more apartments; 10 - a boat, RV, van, etc. |   |
 | TENURE | Home ownership | Integer, 1 - owned by your or someone in this household with a mortgage or loan; 2 - owned by your or someone in this household free and clear; 3 - rented for cash rent; 4 - occupied without payment of cash rent |   |
