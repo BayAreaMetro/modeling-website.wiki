@@ -14,8 +14,8 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 | HHPOP | Population living in households (as opposed to group quarters) | Integer, 0 and up |   |
 | TOTPOP | Total population | Integer, 0 and up |   |
 | EMPRES | Employed residents (household and group quarters) | Integer, 0 and up |   |
-| SFDU | Number of occupied single-family dwelling units (currently not used by the Travel Model) | Integer, 0 and up |   |
-| MFDU | Number of occupied multi-family dwelling units (currently not used by the Travel Model) | Integer, 0 and up |   |
+| SFDU | Number of occupied and unoccupied single-family dwelling units (currently not used by the Travel Model) | Integer, 0 and up |   |
+| MFDU | Number of occupied and unoccupied multi-family dwelling units (currently not used by the Travel Model) | Integer, 0 and up |   |
 | HHINCQ1 | Households in the lowest income quartile (less than $30,000 annually in $2000) | Integer, 0 and up |   |
 | HHINCQ2 | Households in the second lowest income quartile (between $30,000 and $60,000 in $2000) | Integer, 0 and up |   |
 | HHINCQ3 | Households in the second highest income quartile (between $60,000 and $100,000 in $2000) | Integer, 0 and up |   |
