@@ -372,3 +372,23 @@ Transit projects are more complicated.  Some example actions:
 | Light station removal and headway change | *FBP_SC_106_VTA_LRT_Modernization* |
 | Deleting bus route | *FBP_SL_026_SolExpressBus* |
 
+When coding a project with new off-street nodes, see TransitNetworkCoding documentation for how the nodes connect with WNRs, PNRs, transfers and street access. Also, please include information about these nodes in the project's Readme.txt.  For example:
+
+The Readme.txt for MAJ_SMART_to_Cloverdale:
+```
+SMART extension to Cloverdale (adds Healdsburg station as well - see discussion on asana)
+
+https://app.asana.com/0/741988522701299/928782229623017/f
+
+Information for Cloverdale/Healdsburg SMART fare, transfer, PNR, and zone access is already in the network
+
+		Station    wnr   pnr   xfer/network
+Healdsburg      10460     11460  13460   8784
+Cloverdale      15800     15801  15802   8480
+
+station to walk funnel node:    commuter_rail.zac
+station to         pnr node:    commuter_rail.pnr
+network to walk funnel node:    smart_cloverdale.access
+network to         pnr node:    smart_cloverdale.access
+other stops to station xfer:    commuter_rail_neti_xfer_links.dat 
+```
