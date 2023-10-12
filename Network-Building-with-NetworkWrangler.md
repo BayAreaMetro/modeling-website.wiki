@@ -372,9 +372,19 @@ Transit projects are more complicated.  Some example actions:
 | Light station removal and headway change | *FBP_SC_106_VTA_LRT_Modernization* |
 | Deleting bus route | *FBP_SL_026_SolExpressBus* |
 
-When coding a project with new off-street nodes, see TransitNetworkCoding documentation for how the nodes connect with WNRs, PNRs, transfers and street access. Also, please include information about these nodes in the project's Readme.txt.  For example:
+#### Project Coding Documentation
+The **`Readme.txt`** and the **Asana** task for the project should have notes on how the project was implemented in a human-readable form.
 
-The Readme.txt for MAJ_SMART_to_Cloverdale:
+For example, a project may be described as **Extend service hours for operator X**.
+There are many ways this may be done, so the project coder should explain how they interpreted this (which often involves discussion with other staff and/or the project sponsor).  In the end, an explanation might be something like:
+
+_This project goes through every line for operator X applies the maximum headway from the AM, MD and PM periods so that they apply to EA and EV as well. For lines that already had EA or EV service, the headway is not downgraded (but it may be upgraded)._
+
+#### Detailed Notes in **`Readme.txt`**
+
+When coding a project with new off-street nodes, see [TransitNetworkCoding](TransitNetworkCoding) documentation for how the nodes connect with WNRs, PNRs, transfers and street access. Also, please include information about these nodes in the project's **`Readme.txt`**.  For example:
+
+The **`Readme.txt`** for **MAJ_SMART_to_Cloverdale**:
 ```
 SMART extension to Cloverdale (adds Healdsburg station as well - see discussion on asana)
 
