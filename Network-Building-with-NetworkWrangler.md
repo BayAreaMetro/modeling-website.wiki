@@ -402,3 +402,7 @@ network to walk funnel node:    smart_cloverdale.access
 network to         pnr node:    smart_cloverdale.access
 other stops to station xfer:    commuter_rail_neti_xfer_links.dat 
 ```
+
+#### Node Tracking (station, wnr, pnr, xfer, etc.)
+
+In addition to documenting this as described above, it's also good practice to keep this information up-to-date in [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network)'s [Node Description.xls](https://github.com/BayAreaMetro/TM1_2015_Base_Network/blob/master/Node%20Description.xls)
