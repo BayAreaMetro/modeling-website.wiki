@@ -59,7 +59,7 @@ This will automatically put the environment's python into your PATH when you act
 
 Copy-paste the `arcgispro-py3` from `C:\Users\llin\AppData\Local\ESRI\conda\envs` to the conda environment `C:\Users\llin\Anaconda3\envs`
 
-Rename the pasted `arcgispro-py3` in the conda environment to `NetworkWrangler` (or whatever name you understand), then activate the environment as following:
+In Anaconda Powershell Prompt, rename the pasted `arcgispro-py3` in the conda environment to `NetworkWrangler` (or whatever name you understand), then activate the environment as following:
 
 ```dosbatch
 (base) PS C:\> conda env list
@@ -91,7 +91,7 @@ Note: Output has not been copied into the below example because it's long, but t
 (NetworkWrangler) C:\> pip install xlrd
 (NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp39-cp39-win_amd64.whl
 (NetworkWrangler) C:\> pip install geopandas
-(NetworkWrangler) C:\> pip install [partridge](https://pypi.org/project/partridge/)
+(NetworkWrangler) C:\> pip install partridge
 (NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
 (NetworkWrangler) C:\> E:
 (NetworkWrangler) E:\> cd GitHub\NetworkWrangler
