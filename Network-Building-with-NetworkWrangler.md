@@ -33,16 +33,20 @@ These instructions are written assuming installation on Windows (tested on Windo
 * **Clone [NetworkWrangler from Github](https://github.com/BayAreaMetro/NetworkWrangler)** and keep track of where you cloned it.  We typically clone it into our personal `Documents` folder or `Documents\GitHub`.  For example, Flavia's installation is in `C:\Users\ftsang\Documents\GitHub\NetworkWrangler`.
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
 * **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
+* **Install [ArcGIS Pro](https://mtc.maps.arcgis.com/home/index.html) (Optional).**  ArcGIS (3.0 or newer version) and its scripting package `ArcPy` are needed when creating project maps and PDF reports to review the built network. Network building doesn't require ArcGIS Pro. It is strongly recommended to install it. 
 
 ### Installation
 
 #### Step 1: Add the location of Citilabs Cube's `RUNTPP.EXE` to your system's `PATH` environment variable.
 
-This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed; it's most likely installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Add this to your `PATH` variable using the the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), since this will make it persistent in your environment across machine restarts, etc. Conda environments will inherit these environment variables as well.
+This is so that Windows will know where this executable is when *NetworkWrangler* tries to run it in order to build networks.  Again, you’ll need to know where Cube's `RUNTPP.EXE` is installed; it's most likely installed in `C:\Program Files (x86)\Citilabs\CubeVoyager`. Add this to your `PATH` variable using the [Windows GUI](https://www.computerhope.com/issues/ch000549.htm), since this will make it persistent in your environment across machine restarts, etc. Conda environments will inherit these environment variables as well.
 
 #### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
-Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
+To install NetworkWrangler without the ArcGIS and `ArcPy` scripting package, follow the instructions in **Step 2A.**
+To install NetworkWrangler with the optional ArcGIS and `ArcPy` scripting package, follow the instructions in **Step 2B.**
+
+##### Step 2A: Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
 ```dosbatch
 (base) PS C:\> conda create --name NetworkWrangler python=3.9
@@ -50,6 +54,23 @@ Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler
 (NetworkWrangler) PS C:\>
 ```
 This will automatically put the environment's python into your PATH when you activate the environment.
+
+##### Step 2B: Create an environment for NetworkWrangler from ESRI `arcgispro-py3` environment:
+
+Clone `arcgispro-py3` environment using the ArcGIS Pro GUI. Use the gear to the right of the Active Environment widget on the top right.
+![image](https://github.com/BayAreaMetro/modeling-website/assets/41747090/5acb5ddb-69e6-41ff-84f6-9d0fd81f1ef4)
+
+Copy-paste the arcgispro-py3 from `C:\Users\llin\AppData\Local\ESRI\conda\envs` to the conda environment `C:\Users\llin\Anaconda3\envs`
+
+Rename the pasted `arcgispro-py3` in the conda environment to `NetworkWrangler` (or whatever name you understand), then activate the environment as following:
+
+```dosbatch
+(base) PS C:\> conda env list
+(base) PS C:\> conda rename -n arcgispro-py3-clone  NetworkWrangler-py39warcpy
+(base) PS C:\> conda env list
+(base) PS C:\> conda activate NetworkWrangler-py39warcpy
+(NetworkWrangler-py39warcpy) PS C:\>
+```
 
 #### Step 3: Install the required python packages into your conda environment.
 
@@ -73,7 +94,7 @@ Note: Output has not been copied into the below example because it's long, but t
 (NetworkWrangler) C:\> pip install xlrd
 (NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp39-cp39-win_amd64.whl
 (NetworkWrangler) C:\> pip install geopandas
-(NetworkWrangler) C:\> conda install arcpy=3.1 -c esri
+(NetworkWrangler) C:\> pip install partiridge
 (NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
 (NetworkWrangler) C:\> E:
 (NetworkWrangler) E:\> cd GitHub\NetworkWrangler
