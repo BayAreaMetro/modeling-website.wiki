@@ -44,7 +44,7 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 #### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
 * To install NetworkWrangler **without** the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2A**.
-* To install NetworkWrangler **with** the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2B.**
+* To install NetworkWrangler **with** the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2B.**. This is required to use the feature, `--create_project_diffs`.
 
 ##### Step 2A: Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
@@ -56,6 +56,8 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 This will automatically put the environment's python into your PATH when you activate the environment.
 
 ##### Step 2B: Create an environment for NetworkWrangler from ESRI's `arcgispro-py3` environment:
+
+This is useful if you want to use the feature/argument [`--create_project_diffs`](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L374).  In this case, both [geopandas](https://pypi.org/project/geopandas/) and [arcpy](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) are required.  (See [Asana task: Create tool to visualize project diffs](https://app.asana.com/0/13098083395690/1204335016284898/f).)
 
 For this, you need to have [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview) installed.
 Copy the `arcgispro-py3` environment from where the ArcGIS Pro application has installed it (e.g., `C:\Users\llin\AppData\Local\ESRI\conda\envs`) and paste it to your conda environment (e.g., `C:\Users\llin\Anaconda3\envs`)
@@ -79,7 +81,7 @@ In your Anaconda Powershell Prompt, activate your _NetworkWrangler_ environment 
 * [pywin32](https://pypi.org/project/pywin32/)
 * [pandas](https://pandas.pydata.org)
 
-In some cases, additional packages are required.  For example, some network projects require [geopandas](https://pypi.org/project/geopandas/) and its dependencies. Also, when the [`--create_project_diffs`](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L374) argument is used, both [geopandas](https://pypi.org/project/geopandas/) and [arcpy](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) are required.  (See [Asana task: Create tool to visualize project diffs](https://app.asana.com/0/13098083395690/1204335016284898/f).)
+In some cases, additional packages are required.  For example, some network projects require [geopandas](https://pypi.org/project/geopandas/) and its dependencies.
 
 Note that several of these packages don't install smoothly on Windows from pypi, so we have found it useful to download the precompiled windows versions graciously created and posted at Christoph Gohlke's [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/).  The following instructions install the required package, followed by installing _NetworkWrangler_ in [editable mode](https://pip.pypa.io/en/stable/cli/pip_install/#cmdoption-e).
 
