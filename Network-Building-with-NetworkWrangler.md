@@ -43,8 +43,8 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 
 #### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
-To install NetworkWrangler *without* the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2A**.
-To install NetworkWrangler *with* the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2B.**
+* To install NetworkWrangler **without** the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2A**.
+* To install NetworkWrangler **with** the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2B.**
 
 ##### Step 2A: Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
@@ -55,11 +55,12 @@ To install NetworkWrangler *with* the [`ArcPy`](https://pro.arcgis.com/en/pro-ap
 ```
 This will automatically put the environment's python into your PATH when you activate the environment.
 
-##### Step 2B: Create an environment for NetworkWrangler from ESRI `arcgispro-py3` environment:
+##### Step 2B: Create an environment for NetworkWrangler from ESRI's `arcgispro-py3` environment:
 
-Copy-paste the `arcgispro-py3` from `C:\Users\llin\AppData\Local\ESRI\conda\envs` to the conda environment `C:\Users\llin\Anaconda3\envs`
+For this, you need to have [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview) installed.
+Copy the `arcgispro-py3` from where ArcGIS Pro has installed it (e.g., `C:\Users\llin\AppData\Local\ESRI\conda\envs`) and paste it to your conda environment (e.g., `C:\Users\llin\Anaconda3\envs`)
 
-In Anaconda Powershell Prompt, rename the pasted `arcgispro-py3` in the conda environment to `NetworkWrangler` (or whatever name you understand), then activate the environment as following:
+In an Anaconda Powershell Prompt, rename the pasted `arcgispro-py3` conda environment to `NetworkWrangler-py39warcpy` (or whatever name you like), then activate the environment:
 
 ```dosbatch
 (base) PS C:\> conda env list
