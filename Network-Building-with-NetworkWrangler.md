@@ -58,7 +58,7 @@ This will automatically put the environment's python into your PATH when you act
 ##### Step 2B: Create an environment for NetworkWrangler from ESRI's `arcgispro-py3` environment:
 
 For this, you need to have [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview) installed.
-Copy the `arcgispro-py3` from where ArcGIS Pro has installed it (e.g., `C:\Users\llin\AppData\Local\ESRI\conda\envs`) and paste it to your conda environment (e.g., `C:\Users\llin\Anaconda3\envs`)
+Copy the `arcgispro-py3` environment from where the ArcGIS Pro application has installed it (e.g., `C:\Users\llin\AppData\Local\ESRI\conda\envs`) and paste it to your conda environment (e.g., `C:\Users\llin\Anaconda3\envs`)
 
 In an Anaconda Powershell Prompt, rename the pasted `arcgispro-py3` conda environment to `NetworkWrangler-py39warcpy` (or whatever name you like), then activate the environment:
 
