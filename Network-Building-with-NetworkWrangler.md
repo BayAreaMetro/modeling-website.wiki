@@ -57,9 +57,6 @@ This will automatically put the environment's python into your PATH when you act
 
 ##### Step 2B: Create an environment for NetworkWrangler from ESRI `arcgispro-py3` environment:
 
-Clone `arcgispro-py3` environment using the ArcGIS Pro GUI. Use the gear to the right of the Active Environment widget on the top right.
-![image](https://github.com/BayAreaMetro/modeling-website/assets/41747090/5acb5ddb-69e6-41ff-84f6-9d0fd81f1ef4)
-
 Copy-paste the arcgispro-py3 from `C:\Users\llin\AppData\Local\ESRI\conda\envs` to the conda environment `C:\Users\llin\Anaconda3\envs`
 
 Rename the pasted `arcgispro-py3` in the conda environment to `NetworkWrangler` (or whatever name you understand), then activate the environment as following:
@@ -94,7 +91,7 @@ Note: Output has not been copied into the below example because it's long, but t
 (NetworkWrangler) C:\> pip install xlrd
 (NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp39-cp39-win_amd64.whl
 (NetworkWrangler) C:\> pip install geopandas
-(NetworkWrangler) C:\> pip install partiridge
+(NetworkWrangler) C:\> pip install [partridge](https://pypi.org/project/partridge/)
 (NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
 (NetworkWrangler) C:\> E:
 (NetworkWrangler) E:\> cd GitHub\NetworkWrangler
