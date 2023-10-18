@@ -43,8 +43,8 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 
 #### Step 2: Create a conda python environment called `NetworkWrangler` for running _NetworkWrangler_
 
-To install NetworkWrangler without the ArcGIS and `ArcPy` scripting package, follow the instructions in **Step 2A**.
-To install NetworkWrangler with the optional ArcGIS and `ArcPy` scripting package, follow the instructions in **Step 2B.**
+To install NetworkWrangler *without* the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2A**.
+To install NetworkWrangler *with* the [`ArcPy`](https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm) package, follow the instructions in **Step 2B.**
 
 ##### Step 2A: Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
