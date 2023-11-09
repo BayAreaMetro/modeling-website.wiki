@@ -63,6 +63,7 @@ A complete list of transit modes.
 | VINE - Express | 93 | Express |   |
 | SMART - Temporary Express | 94 | Express |
 | VINE - Express | 95 | Express |   |
+| Tri-Delta - Express/BRT (PPA Project) | 96 | BRT |
 | Regional Express ReX Express Routes (PPA Project) - Express | 98 | Express |   |
 | East Bay Ferries | 100 | Ferry |   |
 | Golden Gate Ferry - Larkspur | 101 | Ferry |   |
