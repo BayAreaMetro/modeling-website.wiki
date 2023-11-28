@@ -2,12 +2,24 @@
 
 # Model Documentation and Presentations
 
-## Travel Model One (v 0.0, 0.1) - Released December 2010 (v 0.0) and March 2011 (v 0.1)
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_12_08_In-progress_Calibration.pps" target="_blank" title="In-progress Calibration Technical Presentation"> In-progress Calibration Technical Presentation</a> - Interim results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_11_10_In-progress_Validation.pps" target="_blank" title="In-progress Validation Technical Presentation"> In-progress Validation Technical Presentation</a> - Interim results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_04_28_Draft_Calibration_and_Validation.pdf" target="_blank" title="Draft Calibration and Validation Technical Report">*DRAFT* Calibration and Validation Technical Report</a> - Draft final results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_10_20_RELEASE_Comparison_to_Trip_Based_Model.pdf" target="_blank" title="Comparison to Legacy Trip-based Model Technical Paper">Comparison to Legacy Trip-based Model Technical Paper</a> - <em>Travel Model One </em>and _BAYCAST_
-* <a href="https://mtcdrive.box.com/s/l0r5g5s1rgd3vmoa3ro6qizdzu9z3636" target="_blank" title="Initial Examination of Volume Delay Functions using Caltrans Performance Measurement System Data"> Development Memorandum</a> - Initial Examination of <em>Travel Model One </em>Volume Delay Functions using PeMS data
+## Travel Model 1.5 - [Released March 2019](https://github.com/BayAreaMetro/travel-model-one/releases)
+* [What is Travel Model 1.5?](TravelModel1.5)
+* [Background on TM1.5](https://mtcdrive.box.com/v/2018-10-12-ModelUpdate) - PDF of slides presented to CMAs on Oct 12, 2018
+* [TM 1.5.2 Calibration and Validation Report](https://mtcdrive.box.com/v/TM1-5-2-CalibrationValidation)
+
+## Travel Model One (v 0.6) - Released July 2016
+* [What is Travel Model One (v 0.6)?](TravelModelOneV06)
+* See Travel Model One v0.5 validation; Model year 2000-2015 results are unaffected.
+
+## Travel Model One (v 0.5) - Released January 2015
+* [What is Travel Model One (v 0.5)?](TravelModelOneV05)
+* [Tableau Interactive Validation 2000](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2000Validation)
+* [Tableau Interactive Validation 2005](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2005Validation)
+* [Tableau Interactive Validation 2010](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2010Validation)
+* [Tableau Interactive Validation 2015](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2015Validation)
+
+## Travel Model One (v 0.4) - Released February 2014
+* [Comparison to Version 0.3 Results and Confirmation of Year 2010 Validation](http://data.mtc.ca.gov/wiki_pages/ComparisonAndValidationPresentationVersion04)
 
 ## Travel Model One (v 0.3) - Released April 2012
 * [Calibration and Validation Technical Report](https://mtcdrive.box.com/s/7crr7bwhromi2au42jnpp11fqe5l24xq)
@@ -20,24 +32,12 @@
 * [Year 2010 Validation Technical Presentation](http://data.mtc.ca.gov/wiki_pages/CalibrationAndValidationPresentationYear2010Version03)
 * [Year 2010 Validation Technical Memorandum](https://mtcdrive.box.com/s/sgin680x0xnum12dy9oje9tjb8yaach3)
 
-## Travel Model One (v 0.4) - Released February 2014
-* [Comparison to Version 0.3 Results and Confirmation of Year 2010 Validation](http://data.mtc.ca.gov/wiki_pages/ComparisonAndValidationPresentationVersion04)
- 
-## Travel Model One (v 0.5) - Released January 2015
-* [What is Travel Model One (v 0.5)?](TravelModelOneV05)
-* [Tableau Interactive Validation 2000](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2000Validation)
-* [Tableau Interactive Validation 2005](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2005Validation)
-* [Tableau Interactive Validation 2010](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2010Validation)
-* [Tableau Interactive Validation 2015](http://data.mtc.ca.gov/wiki_pages/TravelModelOneV05TableauInteractive2015Validation)
-
-## Travel Model One (v 0.6) - Released July 2016
-* [What is Travel Model One (v 0.6)?](TravelModelOneV06)
-* See Travel Model One v0.5 validation; Model year 2000-2015 results are unaffected.
-
-## Travel Model 1.5 - [Released March 2019](https://github.com/BayAreaMetro/travel-model-one/releases)
-* [What is Travel Model 1.5?](TravelModel1.5)
-* [Background on TM1.5](https://mtcdrive.box.com/v/2018-10-12-ModelUpdate) - PDF of slides presented to CMAs on Oct 12, 2018
-* [TM 1.5.2 Calibration and Validation Report](https://mtcdrive.box.com/v/TM1-5-2-CalibrationValidation)
+## Travel Model One (v 0.0, 0.1) - Released December 2010 (v 0.0) and March 2011 (v 0.1)
+* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_12_08_In-progress_Calibration.pps" target="_blank" title="In-progress Calibration Technical Presentation"> In-progress Calibration Technical Presentation</a> - Interim results
+* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_11_10_In-progress_Validation.pps" target="_blank" title="In-progress Validation Technical Presentation"> In-progress Validation Technical Presentation</a> - Interim results
+* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_04_28_Draft_Calibration_and_Validation.pdf" target="_blank" title="Draft Calibration and Validation Technical Report">*DRAFT* Calibration and Validation Technical Report</a> - Draft final results
+* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_10_20_RELEASE_Comparison_to_Trip_Based_Model.pdf" target="_blank" title="Comparison to Legacy Trip-based Model Technical Paper">Comparison to Legacy Trip-based Model Technical Paper</a> - <em>Travel Model One </em>and _BAYCAST_
+* <a href="https://mtcdrive.box.com/s/l0r5g5s1rgd3vmoa3ro6qizdzu9z3636" target="_blank" title="Initial Examination of Volume Delay Functions using Caltrans Performance Measurement System Data"> Development Memorandum</a> - Initial Examination of <em>Travel Model One </em>Volume Delay Functions using PeMS data
 
 ## Typical Weekday Flows and Speeds on Freeways
 * Data derived from <a href="http://pems.dot.ca.gov/" target="_blank" title="Caltrans">Caltrans Performance Measurement System</a> (or PeMS) database
