@@ -207,16 +207,20 @@ Mobility.TNC.shared.IVTFactor = 1.5
 === Vehicle Occupancy Factors ===
 The vehicle occupancy factors for taxis, single TNCs, and shared TNCs are shown below. These factors add up to 1.0 across all occupancies (da = drive alone, s2 = shared-ride 2 occupant, s3 = shared-ride 3+ occupant). They are multiplied by the total trips in each mode to determine trips by mode and occupancy.
 
+See [https://github.com/BayAreaMetro/travel-model-one/blob/076d3e42640bf8405d89f6c0dd83cf96f1199b13/utilities/RTP/config_RTP2021/params_2015.properties#L128-L139 source]
 ```
-Taxi.da.share = 0.0
-Taxi.s2.share = 0.9
-Taxi.s3.share = 0.1
+# vehicle occupancy for TNC and Taxi
+Taxi.da.share = 0.00
+Taxi.s2.share = 0.53
+Taxi.s3.share = 0.47
+
 TNC.single.da.share = 0.0
-TNC.single.s2.share = 0.8
-TNC.single.s3.share = 0.2
-TNC.shared.da.share = 0.0
-TNC.shared.s2.share = 0.3
-TNC.shared.s3.share = 0.7
+TNC.single.s2.share = 0.53
+TNC.single.s3.share = 0.47
+
+TNC.shared.da.share = 0.00
+TNC.shared.s2.share = 0.18
+TNC.shared.s3.share = 0.82
 ```
 === Model Outputs ===
 <p>Taxi, Single TNC, and Shared TNC are [https://github.com/BayAreaMetro/modeling-website/wiki/TravelModes#tour-and-trip-modes new modes] in tour and trip output files (modes 19, 20, and 21 respectively). Taxi trips are currently allocated to drive-alone, shared-2, and shared 3+ modes according to a set of factors specified in the params.properties file. Single and Shared TNC trips are allocated to a combined set of additional AV and TNC trip tables according to a similar set of occupancy factors. These additional trip tables are then assigned separately using their respective value-toll eligible path, and a set of PCE factors that can be modified to reflect different passenger car equivalents for AVs versus HVs by facility type.</p>
