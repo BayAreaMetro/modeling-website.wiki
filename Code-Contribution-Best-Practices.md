@@ -25,6 +25,8 @@ There are a number of practices found to be useful in creating code/scripts.  Th
 
 # Documentation
 
+* **Include documentation for methods: input, output and detail on what the method does.  For python, this should be done via docstrings so that the generated documentation can make this more visible.  See examples here: https://bayareametro.github.io/tm2py/develop/api/
+
 * **Describe the work completed and verification tests in a Pull Request**: A basic explanation of the changes made in a PR is a useful way to document chunks of work completed (big or small). The explanation helps future folks looking at the code quickly understand what occurred, and helps the contributor remember the work completed as well as any context for it not visible through the code alone. Even more helpful is a quick report of what was done to verify that the code is working. This can include the environment used to produce the results, and any tests run along with their outcome. For changes that are not meant to affect results, two comparative runs are a useful verification. 
 
 # Workflow
