@@ -72,6 +72,7 @@ A complete list of transit modes.
 | Vallejo Baylink Ferry | 104 | Ferry |   |
 | South San Francisco Ferry | 105 | Ferry |   |
 | Regional Hovercraft (PPA) | 106 | Ferry | PPA 2019 |
+| Treasure Island Ferry | 107 | Ferry | |
 | MUNI Metro | 110 | Light Rail |   |
 | Santa Clara VTA - LRT | 111 | Light Rail |   |
 | Dumbarton Group Rapid Transit (GRT) | 112 | Light Rail | PBA50 Final Blueprint |
