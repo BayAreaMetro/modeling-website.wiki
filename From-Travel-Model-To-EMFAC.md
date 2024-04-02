@@ -49,23 +49,13 @@ For a clickable version of the flowchart below, [view it in diagrams.net](https:
 
 
 ## How to generate a regional level summary after EMFAC is done
-To obtain a concise summary of the EMFAC results at a regional level, the emfac_postproc.py script can be run. This script can be run from any machine that has Python 2.7 installed. The steps to run it are as follows:
+To obtain a concise summary of the EMFAC results at a regional level, the emfac_postproc.py script can be run. This script can be run from any machine that has Python 3 installed. The steps to run it are as follows:
 
-#### Step 1: Open command prompt and go to the model run directory, e.g. 
+Open command prompt and navigate to the model run directory
+Run this script, with SB375 or EIR as argument 1 and the M_DIR as argument 2.
 ```dosbatch
 C:\>cd /d A:\Projects\2050_TM152_FBP_PlusCrossing_16
-```
-#### Step 2: Set M_DIR according to the path in setupmodel.bat, so the output will get copied to the right place on the M drive, e.g.
-```dosbatch
-C:\>set M_DIR=M:\Application\Model One\RTP2021\Blueprint\2050_TM152_FBP_PlusCrossing_16
-```
-#### Step 3: If python is not already on the path by default, you’ll need to:
-```dosbatch
-C:\>set PATH=%PATH%;C:\Python27
-```
-#### Step 4: Run this script, with SB375 or EIR as an argument
-```dosbatch
-C:\>python ctramp/scripts/emfac/emfac_postproc.py SB375
+A:\Projects\2050_TM152_FBP_PlusCrossing_16\>python ctramp/scripts/emfac/emfac_postproc.py SB375 "M:\Application\Model One\RTP2021\Blueprint\2050_TM152_FBP_PlusCrossing_16"
 ```
 This script takes only a couple of seconds to run, and the output will be placed in two locations:
 -	emfac_prep\emfac_ghg.csv within the directory of the full model run, and
