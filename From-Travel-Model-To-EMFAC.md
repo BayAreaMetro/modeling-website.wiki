@@ -49,10 +49,7 @@ For a clickable version of the flowchart below, [view it in diagrams.net](https:
 
 
 ## How to generate a regional level summary after EMFAC is done
-To obtain a concise summary of the EMFAC results at a regional level, the emfac_postproc.py script can be run. This script can be run from any machine that has Python 3 installed. The steps to run it are as follows:
-
-Open command prompt and navigate to the model run directory
-Run this script, with SB375 or EIR as argument 1 and the M_DIR as argument 2.
+To obtain a concise summary of the EMFAC results at a regional level, the [emfac_postproc.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/emfac/emfac_postproc.py) script can be run. This script can be run from any machine that has Python 3 installed. The steps to run it are as follows:
 ```dosbatch
 C:\>cd /d A:\Projects\2050_TM152_FBP_PlusCrossing_16
 A:\Projects\2050_TM152_FBP_PlusCrossing_16\>python ctramp/scripts/emfac/emfac_postproc.py SB375 "M:\Application\Model One\RTP2021\Blueprint\2050_TM152_FBP_PlusCrossing_16"
