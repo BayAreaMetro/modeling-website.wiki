@@ -1,12 +1,9 @@
-[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[EMFAC settings]]
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[Emissions-Modeling-at-MTC]] > [[EMFAC settings]]
 
 ***
-
-This document is work in progress. 
-
-Related documentation that exists now: 
-- https://github.com/BayAreaMetro/modeling-website/wiki/From-Travel-Model-To-EMFAC
-- https://github.com/BayAreaMetro/modeling-website/wiki/EmissionFactors
+Related documentation: 
+- [[From-Travel-Model-To-EMFAC]]
+- [[EmissionFactors]]
 
 EMFAC settings for different types of analysis for MTC:
 
