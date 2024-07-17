@@ -18,7 +18,11 @@ CONTENTS
 1. [Coding a project](#coding-a-project)
    1. [Coding a Roadway Project](#coding-a-roadway-project)
    1. [Coding a Transit Project](#coding-a-transit-project)
-
+1. [Project Coding Process](#project-coding-process)
+   1. [Git Commits](#git-commits)
+   1. [Project Coding Documentation](#project-coding-documentation)
+   1. [Detailed Notes in Readme.txt](#detailed-notes-in-readmetxt)
+   1. [Node Tracking (station, wnr, pnr, xfer, etc.)](#node-tracking-station-wnr-pnr-xfer-etc)
 ---
 
 ## Setting it up for the first time
@@ -374,7 +378,7 @@ Transit projects are more complicated.  Some example actions:
 
 # Project Coding Process
 
-## Git commits
+## Git Commits
 
 Similar to [Code Contribution Best Practices](Code-Contribution-Best-Practices) > [Source Control](Code-Contribution-Best-Practices#source-control), this bullet also applies:
 
