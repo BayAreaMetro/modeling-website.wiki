@@ -420,3 +420,15 @@ other stops to station xfer:    commuter_rail_neti_xfer_links.dat
 ## Node Tracking (station, wnr, pnr, xfer, etc.)
 
 In addition to documenting this as described above, it's also good practice to keep this information up-to-date in [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network)'s [Node Description.xls](https://github.com/BayAreaMetro/TM1_2015_Base_Network/blob/master/Node%20Description.xls)
+
+## Project Coding QA
+
+In June 2024, NetworkWrangler was updated to include a feature for optionally visualizing the effects of a project using Tableau. (See details in [Asana task: Create tool to visualize project diffs](https://app.asana.com/0/15119358130897/1204335016284898/f)  This feature adds two additional optional arguments to the network building scripts referenced above:
+
+`--create_project_diffs`: This will create Project Diffs folders for every application of every project — which is slow, but sometimes useful.
+
+Alternatively, you may specify, `-—create_project_diff [project_name]` to create a Project Diff for a single project when it gets applied.  (If it gets applied multiple times, then it'll get reported for each application).
+
+Additionally, if a project has additional complications requiring a special tableau for visualizing the differences (beyond the [default versions](https://github.com/BayAreaMetro/NetworkWrangler/tree/master/ProjectMapping)), then that tableau can be added to the network project and it will be used instead.
+
+This way, a visualization of the project can be added to the project's Asana task for QA as a screenshot. Alternatively, if the project is too complicated for a screenshot to suffice, the project visualization tableau may be published to MTC's tableau online for others to review the changes.
