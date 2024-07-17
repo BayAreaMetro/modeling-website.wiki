@@ -372,7 +372,17 @@ Transit projects are more complicated.  Some example actions:
 | Light station removal and headway change | *FBP_SC_106_VTA_LRT_Modernization* |
 | Deleting bus route | *FBP_SL_026_SolExpressBus* |
 
-#### Project Coding Documentation
+# Project Coding Process
+
+## Git commits
+
+Similar to [Code Contribution Best Practices](Code-Contribution-Best-Practices) > [Source Control](Code-Contribution-Best-Practices#source-control), this bullet also applies:
+
+* *Communicate effects of commit in the commit comment*: update scripts or code cleanup are not useful commit messages because if someone is trying to find a revision before a particular change was made, they would need to read the entire commit/diff to understand the effect of the change. The commit comment should be more specific -- what's the effect of the update or cleanup? Does it change results? And ideally, the diff should be helpful too -- so when making a bunch of functional changes, I think it can be helpful to do one functional change, and commit it once it's working, and then the next in another commit.
+
+Additionally, because project updates *must be committed* in order to be applied, this means that many commits won't actually be used; they'll simply be fixing bugs in the coding as the coder is testing the project. In this context, it makes sense to *Amend Last Commit* rather than creating a new commit for every change.  That is, if the previous commit *doesn't work*, it can be amended.  Once a project has been applied to create a built network, however, the commit should stand and further updates to the project should be done in a new commit.
+
+## Project Coding Documentation
 The **`Readme.txt`** and the **Asana** task for the project should have notes on how the project was implemented in a human-readable form.
 
 For example, a project may be described as **Extend service hours for operator X**.
@@ -380,7 +390,7 @@ There are many ways this may be done, so the project coder should explain how th
 
 _This project goes through every line for operator X applies the maximum headway from the AM, MD and PM periods so that they apply to EA and EV as well. For lines that already had EA or EV service, the headway is not downgraded (but it may be upgraded)._
 
-#### Detailed Notes in **`Readme.txt`**
+## Detailed Notes in **`Readme.txt`**
 
 When coding a project with new off-street nodes, see [TransitNetworkCoding](TransitNetworkCoding) documentation for how the nodes connect with WNRs, PNRs, transfers and street access. Also, please include information about these nodes in the project's **`Readme.txt`**.  For example:
 
@@ -403,6 +413,6 @@ network to         pnr node:    smart_cloverdale.access
 other stops to station xfer:    commuter_rail_neti_xfer_links.dat 
 ```
 
-#### Node Tracking (station, wnr, pnr, xfer, etc.)
+## Node Tracking (station, wnr, pnr, xfer, etc.)
 
 In addition to documenting this as described above, it's also good practice to keep this information up-to-date in [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network)'s [Node Description.xls](https://github.com/BayAreaMetro/TM1_2015_Base_Network/blob/master/Node%20Description.xls)
