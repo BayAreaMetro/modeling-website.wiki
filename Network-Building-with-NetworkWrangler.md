@@ -50,7 +50,7 @@ This is so that Windows will know where this executable is when *NetworkWrangler
 Open an Anaconda Powershell Prompt and create an environment for NetworkWrangler as follows:
 
 ```dosbatch
-(base) PS C:\> conda create --name NetworkWrangler python=3.9
+(base) PS C:\> conda create --name NetworkWrangler python=3.10
 (base) PS C:\> conda activate NetworkWrangler
 (NetworkWrangler) PS C:\>
 ```
@@ -67,18 +67,11 @@ In your Anaconda Powershell Prompt, activate your _NetworkWrangler_ environment 
 
 In some cases, additional packages are required.  For example, some network projects require [geopandas](https://pypi.org/project/geopandas/) and its dependencies.  To use the `--create_project_diffs` or `--create_project_diff` feature, [geopandas](https://pypi.org/project/geopandas/) is required.
 
-Note that several of these packages don't install smoothly on Windows from pypi, so we have found it useful to download the precompiled windows versions graciously created and posted at Christoph Gohlke's [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/).  The following instructions install the required package, followed by installing _NetworkWrangler_ in [editable mode](https://pip.pypa.io/en/stable/cli/pip_install/#cmdoption-e).
-
 Note: Output has not been copied into the below example because it's long, but the `pip install` commands will result in output.
 
 ```dosbatch
-(NetworkWrangler) C:\> pip install M:\Software\Python\numpy-1.22.4+mkl-cp39-cp39-win_amd64.whl
-(NetworkWrangler) C:\> pip install M:\Software\Python\pywin32-304.0-cp39-cp39-win_amd64.whl
-(NetworkWrangler) C:\> pip install M:\Software\Python\SimpleParse-2.2.2-cp39-cp39-win_amd64.whl
-(NetworkWrangler) C:\> pip install xlrd
-(NetworkWrangler) C:\> pip install M:\Software\Python\pandas-1.4.3-cp39-cp39-win_amd64.whl
-(NetworkWrangler) C:\> pip install geopandas
-(NetworkWrangler) C:\> pip install partridge
+(NetworkWrangler) C:\> pip install xlrd SimpleParse numpy pywin32 pandas
+(NetworkWrangler) C:\> pip install geopandas partridge
 (NetworkWrangler) C:\> rem Navigate to where your NetworkWrangler GitHub repo is cloned
 (NetworkWrangler) C:\> E:
 (NetworkWrangler) E:\> cd GitHub\NetworkWrangler
