@@ -9,6 +9,8 @@ The basic premise is that we start with a base network (representing 2015), laye
 ---
 CONTENTS
 
+1. [Background of Network Coding](#background-of-network-coding)
+
 1. [Setting it up for the first time](#Setting-it-up-for-the-first-time)
    1. [Software requirements](#software-requirements)
    1. [Installation](#installation)
@@ -25,6 +27,32 @@ CONTENTS
    1. [Node Tracking (station, wnr, pnr, xfer, etc.)](#node-tracking-station-wnr-pnr-xfer-etc)
    1. [Project Coding Quality Assurance (QA)](#project-coding-qa)
 ---
+## Background of Network Coding
+How a transportation project is reflected in the Travel Model One network is specified by the following two sets of modeling files:
+1) **project definitions**
+
+Project definition represents how a project will change the network, e.g. modifying the transit services or freeway lanes in a certain year (referred to as the “opening year”). Information of project definition generally comes from the Fact Sheet of each project. The Fact Sheet is usually created by MTC planning staff in collaboration with project sponsors. Project definitions are stored in local Git repositories in the Box folder "TM1_NetworkProjects". 
+
+In the [TM1 network project Box folder](https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x), each subfolder represents one project, coded as a local Git repository (that is not on GitHub). A local Git repository saves the commit history locally, in the .git folder, instead of remotely on GitHub.
+Occasionally, even with the Box Driver installed locally, Box has challenges syncing the complete Git history down to the local drive, causing the local files to miss the latest project coding changes committed by other modelers. To resolve this, MTC staff recommend installing [Visual Studio Code](https://code.visualstudio.com/) and open the entire [TM1 network project Box folder](https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x) in VS Code, which would force Box to sync down all the commits.
+
+2) **network specification**
+
+Network specification (e.g. [net_spec_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py)) represents which projects will be added to the network in which year, and whether it will affect the roadway and/or transit network. This is usually informed by policy discussions around which projects will get funding and when will get the funding. 
+
+For projects with both roadway and transit components, include them in both the hwy and trn parts of the network specification, e.g. the project “FBP_NP_036_SR29_Imola_PNR”. 
+
+Some projects have multiple phases, with different components with different opening years, then they may need to be added to multiple years in the network specification, each year accounting for the opening component of that year, e.g. the “Bridge_Toll_Updates_rtp2025” project applies in years 2015, 2020, 2023, 2025, 2030.
+
+While a project can open in any year, Travel Model One network is built at 5-year intervals (except for 2023), therefore, a project that opens in the between years should be in the end year of the 5-year interval in network specification. E.g., the [BART Irvington Station](https://app.asana.com/0/1204959680579890/1205079740803063/f) project opens in year 2043, then the project should have an opening year of 2043 in the project definition, and be in year 2045 in the network specification.
+
+When a project is coded into the network, both sets of modeling files should be consistent with the Fact Sheet.
+* When coding a project for the first time, a new local Git repository needs to be created, and the project needs to be added to the network specification in the correct year and type (hwy – roadway projects or trn – transit projects). 
+* There are cases when a project was already coded in a previous planning/modeling effort, but the project definitions have changed, necessitating an update to the existing project coding. The update may involve one or both sets of the above-mentioned modeling files.
+
+**Additional information on Project Name**
+
+Projects typically have a different name in Travel Model One from the name in the Plan (or RTP ID) and Project Performance Assessment (or PPA ID). Modeled project name is used in network coding, including in project definition and network specification. In the [PBA50+ TM Project Coding Asana project](https://app.asana.com/0/1204959680579890/1205088048625555), the “NetworkProjects Folder Name” tag shows the project name in the model. For example, the [San Pablo BRT project](https://app.asana.com/0/1204959680579890/1205533326716983/f) has PBA50_RTPID "21-T10-077", PBA50_PPA ID "2100", and NetworkProjects Folder Name (modeled name) "MAJ_SanPablo_BRT".
 
 ## Setting it up for the first time
 
