@@ -28,7 +28,7 @@ CONTENTS
    1. [Project Coding Quality Assurance (QA)](#project-coding-qa)
 ---
 ## Background of Network Coding
-How a transportation project is reflected in the Travel Model One network is specified by the following two sets of modeling files:
+How a transportation project is reflected in the Travel Model One network is specified by the following _**two sets of modeling files**_:
 1) **project definitions**
 
 Project definition represents how a project will change the network, e.g. modifying the transit services or freeway lanes in a certain year (referred to as the “opening year”). Information of project definition generally comes from the Fact Sheet of each project. The Fact Sheet is usually created by MTC planning staff in collaboration with project sponsors. Project definitions are stored in local Git repositories in the Box folder "TM1_NetworkProjects". 
@@ -46,9 +46,11 @@ Some projects have multiple phases, with different components with different ope
 
 While a project can open in any year, Travel Model One network is built at 5-year intervals (except for 2023), therefore, a project that opens in the between years should be in the end year of the 5-year interval in network specification. E.g., the [BART Irvington Station](https://app.asana.com/0/1204959680579890/1205079740803063/f) project opens in year 2043, then the project should have an opening year of 2043 in the project definition, and be in year 2045 in the network specification.
 
+**Code/Update a Network Project**
+
 When a project is coded into the network, both sets of modeling files should be consistent with the Fact Sheet.
 * When coding a project for the first time, a new local Git repository needs to be created, and the project needs to be added to the network specification in the correct year and type (hwy – roadway projects or trn – transit projects). 
-* There are cases when a project was already coded in a previous planning/modeling effort, but the project definitions have changed, necessitating an update to the existing project coding. The update may involve one or both sets of the above-mentioned modeling files.
+* There are cases when a project was already coded in a previous planning/modeling effort, but the project definitions have changed, necessitating an update to the existing project coding. The update may involve the project definition, or the network specification, or both.
 
 **Additional information on Project Name**
 
