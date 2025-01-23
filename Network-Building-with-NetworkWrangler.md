@@ -281,7 +281,7 @@ d-----         6/29/2023  11:05 AM                trn
 
 ## Coding a Project
 
-Network projects are coded as folders within **`M:\Application\Model One\NetworkProjects`** (configured in [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py#L56) and [build_network_mtc_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L386).  Each project or folder is a [local Git repository](https://www.intertech.com/Blog/introduction-to-git-concepts/) (that will not be attached to a remote repository -- so it will be standalone).  
+Network projects are coded as folders within **`M:\Application\Model One\NetworkProjects`** (configured in [build_network_mtc.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc.py#L56) and [build_network_mtc_blueprint.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/6c3263964c0e15eaf86f8c636530bde5a0fee543/scripts/build_network_mtc_blueprint.py#L386).  Each project or folder is a [local Git repository](https://www.intertech.com/Blog/introduction-to-git-concepts/); note that this means these *repositories are not attached to a remote repository*.  
 
 ### Step 1: Create project folder
 
@@ -312,7 +312,7 @@ Initially, just make the minimal changes to `README.txt` and `__init__.py` and g
 
 Now your project is ready to be added to a network.
 
-### Step 4. Build a network with your project
+### Step 4a. Build a test network with your project
 
 Modify your local copy of [net_spec_test.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py) in a text editor to add your project.  You can add it to any year by adding the string to the `hwy` and\or `trn` list for that year (depending on what kind of project it is).
 
@@ -327,7 +327,17 @@ NETWORK_PROJECTS = collections.OrderedDict([
     ...
 ```
 
-Now, [build a test network as described above](#build-a-test-network).
+Now, [build a test network as described above](#build-a-test-network).  There is no need to commit testing changes to GitHub unless someone else needs to replicate the test.
+
+### Step 4b. When working on a full network build, for example, for building the Blueprint Network, it typically makes sense to just test the project in the context of the full network, because it will also test how the project interacts with other projects.  This involves modifying a network specification on GitHub, e.g. [`net_spec_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py). If other people are working on the same file at the same time, conflicts will arise! The best practice is to:
+
+1. Use the [GitHub Desktop application](https://github.com/apps/desktop). This is useful because [NetworkWrangler has a remote repository on GitHub](https://github.com/BayAreaMetro/NetworkWrangler) and changes will need to be pushed there.
+2. Use the UI to *Pull Origin* so your local clone is up-to-date with the GitHub remote repository
+3. Make your changes and test them.
+4. *Pull Origin* one more time before committing your changes, and fix any merge issues.
+5. Commit your changes with a commit message summarizing the changes.
+6. Push your commit to the GitHub remote repository.
+
 
 ### Coding a Roadway Project
 
