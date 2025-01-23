@@ -312,7 +312,7 @@ Initially, just make the minimal changes to `README.txt` and `__init__.py` and g
 
 Now your project is ready to be added to a network.
 
-### Step 4a. Build a test network with your project
+### Step 4a. For testing, build a test network with your project
 
 Modify your local copy of [net_spec_test.py](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_test.py) in a text editor to add your project.  You can add it to any year by adding the string to the `hwy` and\or `trn` list for that year (depending on what kind of project it is).
 
@@ -329,7 +329,9 @@ NETWORK_PROJECTS = collections.OrderedDict([
 
 Now, [build a test network as described above](#build-a-test-network).  There is no need to commit testing changes to GitHub unless someone else needs to replicate the test.
 
-### Step 4b. When working on a full network build, for example, for building the Blueprint Network, it typically makes sense to just test the project in the context of the full network, because it will also test how the project interacts with other projects.  This involves modifying a network specification on GitHub, e.g. [`net_spec_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py). If other people are working on the same file at the same time, conflicts will arise! The best practice is to:
+### Step 4b. Or build out the full network with your changes
+
+When working on a full network build, for example, for building the Blueprint Network, it typically makes sense to just test the project in the context of the full network, because it will also test how the project interacts with other projects.  This involves modifying a network specification on GitHub, e.g. [`net_spec_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py). If other people are working on the same file at the same time, conflicts will arise! The best practice is to:
 
 1. Use the [GitHub Desktop application](https://github.com/apps/desktop). This is useful because [NetworkWrangler has a remote repository on GitHub](https://github.com/BayAreaMetro/NetworkWrangler) and changes will need to be pushed there.
 2. Use the UI to *Pull Origin* so your local clone is up-to-date with the GitHub remote repository
