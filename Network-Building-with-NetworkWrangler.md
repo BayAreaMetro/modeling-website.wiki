@@ -334,11 +334,11 @@ Now, [build a test network as described above](#build-a-test-network).  There is
 When working on a full network build, for example, for building the Blueprint Network, it typically makes sense to just test the project in the context of the full network, because it will also test how the project interacts with other projects.  This involves modifying a network specification on GitHub, e.g. [`net_spec_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py). If other people are working on the same file at the same time, conflicts will arise! The best practice is to:
 
 1. Use the [GitHub Desktop application](https://github.com/apps/desktop). This is useful because [NetworkWrangler has a remote repository on GitHub](https://github.com/BayAreaMetro/NetworkWrangler) and changes will need to be pushed there.
-2. Use the UI to *Pull Origin* so your local clone is up-to-date with the GitHub remote repository
+2. Use the UI to *Fetch Origin* or *Pull Origin* so your local clone is up-to-date with the GitHub remote repository
 3. Make your changes and test them.
-4. *Pull Origin* one more time before committing your changes, and fix any merge issues.
+4. *Fetch Origin* or *Pull Origin* one more time before committing your changes, and fix any merge issues.
 5. Commit your changes with a commit message summarizing the changes.
-6. Push your commit to the GitHub remote repository.
+6. *Push your commit* to the GitHub remote repository.
 
 
 ### Coding a Roadway Project
