@@ -17,6 +17,10 @@ The population synthesizer generates this household file and a [person file](Pop
 | VEHICL | Number of vehicles available | Integer, 1 - one vehicle; 2 - two vehicles; 3 - three vehicles; 4 - four vehicles; 5 - five vehicles; 6 - six or more vehicles |   |
 | hinccat1 | Household income categorization number 1 | Integer, 1 - 0 to 20k(-); 2 - 20 to 50k; 3 - 50 to 100k; 4 - more than 100k |   |
 | UNITTYPE | Housing unit type, from `TYPEHUGQ` in PUMS | Integer, 1 - household in housing unit, 3 - household in Non-institutional group quarters | |
+| poverty_income_YYYYd | Poverty threshold income using [Poverty Guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines/prior-hhs-poverty-guidelines-federal-register-references). For model year > 2023, uses 2023. Added for TM1.6.1; See [postprocess_recode.py](https://github.com/BayAreaMetro/populationsim/blob/master/bay_area/postprocess_recode.py) | Integer, representing YYYY dollars | |
+| poverty_income_2000d | Same as previous | Integer, representing 2000 dollars | |
+| pct_of_poverty | Household income as a percent of poverty, or 100*HINC/poverty_income_2000d | Integer, with 100 meaning the household income = 100% of poverty | |
+
 ### Included in Travel Model 1.0 Files (Dropped from Travel Model 1.5 Files)
 
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
