@@ -103,7 +103,7 @@ CAPCLASS itself is determined by the following factors:
 In the script [`set_capclass.job`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: `CAPCLASS = (AT * 10) + FT`. However, overrides apply when: 
 - the freeway is managed with ramp metering infrastructure i.e. Traffic Operations (TOS) = 1, or 
 - signals on the roadway segment are coordinated i.e. Signal Coordination (SIGCOR) = 1, or 
-- [the link is part of the I-280 freeway](https://github.com/BayAreaMetro/NetworkWrangler/blob/e291ea44c6d770f939b5a8dcf6effb2088da2449/scripts/set_capclass.job#L87-L88) i.e. Route Number (ROUTENUM) =280 (to enable a special setting for the free-flow speed on I-280, which has a higher observed average speed than other freeways in the region)
+- [the link is part of the I-280 freeway](https://github.com/BayAreaMetro/NetworkWrangler/blob/e291ea44c6d770f939b5a8dcf6effb2088da2449/scripts/set_capclass.job#L87-L88) i.e. Route Number (ROUTENUM) =280 (to enable a special setting for the free flow speed on I-280, which was observed to have a higher free flow speed than other freeways in the region)
  
 The spreadsheet [`Capclass_Speed_Capacity.xlsx`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/Capclass_Speed_Capacity.xlsx) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
 
