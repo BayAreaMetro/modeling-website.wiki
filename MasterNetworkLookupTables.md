@@ -9,7 +9,7 @@ Definition of variables included in the master network.
 * [Toll Code (TOLLCLASS)](MasterNetworkLookupTables#toll-code-tollclass)
 * [Facility Type (FT)](MasterNetworkLookupTables#facility-type-ft)
 * [Area Type (AT)](MasterNetworkLookupTables#area-type-at)
-* [Capacity Class(CAPCLASS)](MasterNetworkLookupTables#capcity-class-capclass)
+* [Capacity Class (CAPCLASS)](MasterNetworkLookupTables#capcity-class-capclass)
 * [Bus Rapid Transit (BRT)](MasterNetworkLookupTables#bus-rapid-transit-brt)
 
 
