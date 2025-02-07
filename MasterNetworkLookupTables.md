@@ -9,7 +9,7 @@ Definition of variables included in the master network.
 * [Toll Code (TOLLCLASS)](MasterNetworkLookupTables#toll-code-tollclass)
 * [Facility Type (FT)](MasterNetworkLookupTables#facility-type-ft)
 * [Area Type (AT)](MasterNetworkLookupTables#area-type-at)
-* [Capacity Class (CAPCLASS)](MasterNetworkLookupTables#capcity-class-capclass)
+* [Capacity Class (CAPCLASS)](MasterNetworkLookupTables#capacity-class-capclass)
 * [Bus Rapid Transit (BRT)](MasterNetworkLookupTables#bus-rapid-transit-brt)
 
 
@@ -90,7 +90,8 @@ The formula is as follows:  (total population + 2.5 * total employment) / (deve
 | 6 | Not an area type, this is added to enable a special capclass 62 for I280 in TM1.5| NA |
 
 ## Capacity Class (CAPCLASS)
-CAPCLASS determines the capacity (CAP), free flow speed (FFS), and critical speed of a link.  
+
+CAPCLASS determines the capacity (CAP), free flow speed (FFS), and critical speed (CritSpd) of the link.  
 
 CAPCLASS itself is determined by the following factors:  
 - Area Type (AT)  
