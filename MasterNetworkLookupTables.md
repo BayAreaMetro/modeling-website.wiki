@@ -90,7 +90,7 @@ The formula is as follows:  (total population + 2.5 * total employment) / (deve
 | 6 | Not an area type, this is added to enable a special capclass 62 for I280 in TM1.5| NA |
 
 ## Capacity Class (CAPCLASS)
-CAPCLASS determines the capacity, free-flow speed, and critical speed of roadways.  
+CAPCLASS determines the capacity (CAP), free flow speed (FFS), and critical speed of a link.  
 
 CAPCLASS itself is determined by the following factors:  
 - Area Type (AT)  
