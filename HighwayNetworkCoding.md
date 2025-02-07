@@ -14,7 +14,7 @@ Input network (freeflow.net) attributes:
 | B | To node | 20300 |
 | DISTANCE | Link Distance (miles) | 14.1 |
 | SPDCLASS | Speed Class Type | 19 |
-| CAPCLASS | Capacity Class Type | 19 |
+| CAPCLASS | [Capacity Class](https://github.com/BayAreaMetro/modeling-website/wiki/MasterNetworkLookupTables#capclass-capclass). It determines the capacity, free-flow speed, and critical speed of a link.| 19 |
 | ROUTENUM | Highway number (e.g. 101, 880, 80, etc).  0 if not applicable. | 101 |
 | ROUTEDIR | If ROUTENUM set, one of `N`,`S`,`E` or `W`.  Blank if not applicable. | N |
 | AUX | ?? | 0 |
