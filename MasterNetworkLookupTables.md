@@ -98,12 +98,7 @@ CAPCLASS itself is determined by the following factors:
 - Traffic Operations (TOS)  
 - Signal Coordination (SIGCOR)  
 
-In the script `set_capclass.job`, CAPCLASS is calculated using the formula:
-CAPCLASS = (AT * 10) + FT
-
-However, overrides apply when:  
-- Traffic Operations (TOS) = 1  
-- Signal Coordination (SIGCOR) = 1  
+In the script [set_capclass.job](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: CAPCLASS = (AT * 10) + FT. However, overrides apply when Traffic Operations (TOS) = 1 and Signal Coordination (SIGCOR) = 1  
 
 The spreadsheet [`Capclass_Speed_Capacity.xlsx`](#) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
 
