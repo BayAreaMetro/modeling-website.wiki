@@ -99,7 +99,7 @@ CAPCLASS itself is determined by the following factors:
 - Traffic Operations (TOS)  
 - Signal Coordination (SIGCOR)  
 
-In the script [`set_capclass.job`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: `CAPCLASS = (AT * 10) + FT`. However, overrides apply when Traffic Operations (TOS) = 1 and Signal Coordination (SIGCOR) = 1  The spreadsheet [`Capclass_Speed_Capacity.xlsx`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/Capclass_Speed_Capacity.xlsx) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
+In the script [`set_capclass.job`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: `CAPCLASS = (AT * 10) + FT`. However, overrides apply when freeway is managed with ramp metering infrastructure i.e. Traffic Operations (TOS) = 1) or Signal Coordination (SIGCOR) = 1  The spreadsheet [`Capclass_Speed_Capacity.xlsx`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/Capclass_Speed_Capacity.xlsx) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
 
 The relationships between CAPCLASS, capacity, and free-flow speed are specified in `set_capclass.job`. The relationship between CAPCLASS and critical speed is defined in [`FreeFlowSpeed.block`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/FreeFlowSpeed.block).  
 
