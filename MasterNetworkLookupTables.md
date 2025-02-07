@@ -9,6 +9,7 @@ Definition of variables included in the master network.
 * [Toll Code (TOLLCLASS)](MasterNetworkLookupTables#toll-code-tollclass)
 * [Facility Type (FT)](MasterNetworkLookupTables#facility-type-ft)
 * [Area Type (AT)](MasterNetworkLookupTables#area-type-at)
+* [Capacity Class(CAPCLASS)](MasterNetworkLookupTables#capcity-class-capclass)
 * [Bus Rapid Transit (BRT)](MasterNetworkLookupTables#bus-rapid-transit-brt)
 
 
@@ -87,6 +88,29 @@ The formula is as follows:  (total population + 2.5 * total employment) / (deve
 | 4 | Suburban | 6 to 30 |
 | 5 | Rural | &lt; 6 |
 | 6 | Not an area type, this is added to enable a special capclass 62 for I280 in TM1.5| NA |
+
+## Capacity Class (CAPCLASS)
+CAPCLASS determines the capacity, free-flow speed, and critical speed of roadways.  
+
+CAPCLASS itself is determined by the following factors:  
+- Area Type (AT)  
+- Facility Type (FT)  
+- Traffic Operations (TOS)  
+- Signal Coordination (SIGCOR)  
+
+In the script `set_capclass.job`, CAPCLASS is calculated using the formula:
+CAPCLASS = (AT * 10) + FT
+
+However, overrides apply when:  
+- Traffic Operations (TOS) = 1  
+- Signal Coordination (SIGCOR) = 1  
+
+The spreadsheet [`Capclass_Speed_Capacity.xlsx`](#) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
+
+The relationships between CAPCLASS, capacity, and free-flow speed are specified in `set_capclass.job`.  
+
+The relationship between CAPCLASS and critical speed is defined in [`FreeFlowSpeed.block`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/FreeFlowSpeed.block).  
+
  
 ## Bus Rapid Transit (BRT)
 
