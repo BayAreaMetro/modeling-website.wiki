@@ -97,9 +97,10 @@ CAPCLASS itself is determined by the following factors:
 - Area Type (AT)  
 - Facility Type (FT)  
 - Traffic Operations (TOS)  
-- Signal Coordination (SIGCOR)  
+- Signal Coordination (SIGCOR)
+- Route Number (ROUTENUM), as there is a special treatment for the I-280 to reflect the higher average speed on this freeway  
 
-In the script [`set_capclass.job`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: `CAPCLASS = (AT * 10) + FT`. However, overrides apply when freeway is managed with ramp metering infrastructure i.e. Traffic Operations (TOS) = 1 or signals on the roadway segment are coordinated i.e. Signal Coordination (SIGCOR) = 1. The spreadsheet [`Capclass_Speed_Capacity.xlsx`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/Capclass_Speed_Capacity.xlsx) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
+In the script [`set_capclass.job`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/set_capclass.job), CAPCLASS is calculated using the formula: `CAPCLASS = (AT * 10) + FT`. However, overrides apply when freeway is managed with ramp metering infrastructure i.e. Traffic Operations (TOS) = 1, or signals on the roadway segment are coordinated i.e. Signal Coordination (SIGCOR) = 1, or [when the link is on the I-280 freeway](https://github.com/BayAreaMetro/NetworkWrangler/blob/e291ea44c6d770f939b5a8dcf6effb2088da2449/scripts/set_capclass.job#L87-L88) i.e. Route Number (ROUTENUM) =280. The spreadsheet [`Capclass_Speed_Capacity.xlsx`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/Capclass_Speed_Capacity.xlsx) illustrates how CAPCLASS is calculated in `set_capclass.job`.  
 
 The relationships between CAPCLASS, capacity (CAP), and free flow speed (FFS) are specified in `set_capclass.job`. The relationship between CAPCLASS and critical speed (CritSpd) is defined in [`FreeFlowSpeed.block`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/block/FreeFlowSpeed.block).  
 
