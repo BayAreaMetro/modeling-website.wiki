@@ -198,6 +198,13 @@ To make your changes take effect please reactivate your environment
 To make your changes take effect please reactivate your environment
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
 ```
+Note: currently, TM1_NetworkProjects is on Box. When running NetworkWrangler on a shared modeling server where Box is not installed, when remoting into the modeling server via Remote Desktop Connection, include local TM1_NetworkProjects directory in the "Local Resources" option - this allows accessing local Box folder from the modeling server. Then, use tsclient to access the TM1_NetworkProjects folder and set the environment variable as the following example:
+```dosbatch
+:: Set this to your BOX path where the TM1_NetworkProjects are located (https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x)
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=\\tsclient\C\Users\ywang\Box\Modeling and Surveys\TM1_NetworkProjects"
+To make your changes take effect please reactivate your environment
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
+```
 
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
 
