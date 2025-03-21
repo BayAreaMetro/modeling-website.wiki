@@ -63,6 +63,12 @@ pip install simpledbf
 
 rem for RunResults.py
 pip install xlwings xlsxwriter openpyxl
+
+rem for exporting networks to shapefiles
+pip install geopandas
+
+rem for off model calculators
+pip install pyreadr
 ```
 
 ### RuntimeConfiguration.py
