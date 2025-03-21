@@ -23,7 +23,6 @@ The <strong>INPUT </strong>directory contains all of the InputFiles required to 
    * <strong>popsyn </strong>-- contains the synthetic population files per the formats described on the PopSynHousehold and PopSynPerson pages.
 The <strong>RunModel.bat </strong>contains a list of MS-DOS instructions that control model flow.
 
-*Update:* In order to track the sources of `INPUT` files and `CTRAMP` files, MTC staff has begun using a setup script to setup the model to run.  The current version of this is [`SetUpModel_PBA50.bat`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/SetUpModel_PBA50.bat).
 
 ### Verify and update paths in SetPath.bat
 
