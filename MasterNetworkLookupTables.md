@@ -71,7 +71,7 @@ Definition of variables included in the master network.
 | 5 | Freeway ramp |
 | 6 | Dummy link |
 | 7 | Major arterial |
-| 8 | Managed Freeway |
+| 8 | ITS-managed Freeway (not relevant to pricing or tolling) |
 | 9 | Special facility |
 | 10 | Toll plaza |
 
