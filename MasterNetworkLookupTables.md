@@ -19,7 +19,7 @@ Definition of variables included in the master network.
 |-----|------------|
 | 0 | Freeway is _not_ managed with ramp metering infrastructure |
 | 1 | Freeway is managed with ramp metering infrastructure |
-| ~~2~~ | ~~Freeway is managed with ramp metering and other (tbd) infrastructure~~ |
+| 2 | Freeway is managed with ramp metering and other (tbd) infrastructure. Note that setting this does not trigger anything, but setting FT=8 will automatically set this in (set_capclass.job](https://github.com/BayAreaMetro/NetworkWrangler/blob/d5ac2f745848a13c9362352d77f137d8318f67b9/scripts/set_capclass.job#L45) |
 
 ## Arterial Signal Coordination (SIGCOR)
 
