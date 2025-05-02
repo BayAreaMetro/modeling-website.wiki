@@ -2,6 +2,13 @@
 
 # Model Documentation and Presentations
 
+## Travel Model 1.6.1 - [Release May 2025](https://github.com/BayAreaMetro/travel-model-one/releases/tag/TM1.6.1)
+
+* TM1.6.1 is the codebase used for the PBA50+ Final Blueprint. These updates were made between the PBA50+ Draft Blueprint and the PBA50+ Final Blueprint.
+* See [Summary of Changes for TM1.6.1](https://github.com/BayAreaMetro/travel-model-one/releases/tag/TM1.6.1)
+* [TM 1.6.1 Calibration and Validation Report](https://mtcdrive.box.com/v/TM1-6-1-CalibrationValidation)
+
+
 ## Travel Model 1.6 - [Released February 2023](https://github.com/BayAreaMetro/travel-model-one/releases/tag/TM1.6.0)
 
 The COVID-19 pandemic has brought about profound changes in travel pattern across the nine-county San Francisco Bay Area. To ensure MTC/ABAG is prepared for the analytical needs associated with Plan Bay Area 2050+ (which is intended to fulfill federal and state requirements as a Regional Transportation Plan and Sustainable Communities Strategy), MTC/ABAG staff implemented necessary updates of the Travel Model. These updates not only aim to better represent the region’s work-from-home (WFH) behavior and the changes in mode preferences post-COVID, but they also seek to enhance the Travel Model’s utility for future scenario exploration for the rapidly evolving situation. More details are provided in [TM 1.6.0 Calibration and Validation Report](https://mtcdrive.box.com/v/TM1-6-0-CalibrationValidation).
