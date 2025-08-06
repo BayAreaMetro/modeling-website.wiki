@@ -41,3 +41,12 @@ Additional information on travel model system design, UECs, key inputs, properti
 The MTC/ABAG travel model generates spatially and temporally specific estimates of vehicle usage and speed for a typical weekday. This data is then input into an emissions model to estimate on-road mobile source criteria pollutants and carbon dioxide emissions (used as a proxy for all greenhouse gases). For the current plan air quality analyses, MTC and ABAG used the California Air Resource Board’s EMissions FACtor (EMFAC) 2014 for SB 375 calculations, EMFAC 2021 for off-model strategies’ emission calculations and Plan Bay Area 2050+ Equity Analysis and Performance Analysis calculations, CT-EMFAC 2021 - adjusted to EMFAC 2025 particulate matter and exhaust emissions-for Plan Bay Area 2050+ EIR mobile source air toxic emission inventory estimation, and EMFAC 2025 for Plan Bay Area 2050+ EIR criteria pollutant emission inventory estimation.
 
 See https://github.com/BayAreaMetro/modeling-website/wiki/Emissions-Modeling-at-MTC for more information on emissions modeling.
+
+# Travel Model Application
+Travel Model One has been applied to various scenario planning efforts, transportation project assessments, and policy studies. Below are major application projects; this is not an exhaustive list.
+* [Regional Transportation Plan (RTP) / Sustainable Communities Strategy (SCS)](https://planbayarea.org/plan-bay-area-2050-plus)
+* [TIP](https://mtc.ca.gov/funding/transportation-improvement-program-tip) and [STIP](https://mtc.ca.gov/funding/state-funding/state-transportation-improvement-program-stip)
+* [Transportation Project Performance Assessment](https://mtc.ca.gov/planning/long-range-planning/plan-bay-area-2050/horizon/project-performance-assessment)
+* [Next Generation Bay Area Freeways Study](https://mtc.ca.gov/planning/transportation/regional-transportation-studies/next-generation-bay-area-freeways-study)
+* [Transit 2050+](https://mtc.ca.gov/planning/long-range-planning/plan-bay-area-2050/transit-2050-plus)
+
