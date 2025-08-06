@@ -2,7 +2,9 @@
 
 ***
 
-_Model Version 0.5 - 1.5_
+_Model Version 0.5 - 1.6_
+
+[[Travel-Model-One-Overview]] - An overview of the travel modeling suite
 
 [[ComputingEnvironment]] - Description of the hardware and software used by the model
 
