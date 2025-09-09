@@ -66,3 +66,7 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 | 7 | Napa | 1291-1317 |
 | 8 | Sonoma | 1318-1403 |
 | 9 | Marin | 1404-1454 |
+
+
+## External Zones for Interregional Travel
+See https://github.com/BayAreaMetro/travel-model-one/tree/3eadacd7b8abc4a3aa7f6fb4fe9317f5e8cb593f/utilities/ix-ex#gateway-nodes.
