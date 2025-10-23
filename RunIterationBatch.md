@@ -93,4 +93,4 @@ After the assignment of vehicles to the roadway is complete, the roadway network
 1. Execute *MergeNetworks.job*, a script that combines the time-of-day-specific networks into a single network,computes daily network characteristics, and writes out a CSV version of the daily network file.
 Once complete, these steps create a network with a representation of congested speeds that are fed into the next iteration of the demand models. The user of the model is required to examine the output from the *TestNetworkConvergence.job* script to determine if the network has stablized to a sufficient degree to determine that additional iterations of the demand model and not necessary.
 
--- Main.DavidOry - 20 Jan 2012
+-- Main.LisaZorn - 23 Oct, 2018
