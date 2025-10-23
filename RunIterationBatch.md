@@ -4,7 +4,7 @@
 
 # Run Iteration Batch File: Details
 
-The *RunIteration.bat* file is called repeatedly by the RunModelBatch file during execution of the MTC travel model. This page explicates the steps incuded in the *RunIteration.bat* instructions. Please note that if RunModelBatch is on iteration 0, the first three steps in the process described below are skipped.
+The *RunIteration.bat* file is called repeatedly by the [[RunModelBatch]] file during execution of the MTC travel model. This page explicates the steps incuded in the *RunIteration.bat* instructions. Please note that if RunModelBatch is on iteration 0, the first three steps in the process described below are skipped.
 
 ## Step 1: Build highway and transit skims
 
