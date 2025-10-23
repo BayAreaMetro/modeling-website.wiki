@@ -66,7 +66,19 @@ The highway assignment step (*HwyAssign.job*) combines the internal/external, co
 1. Very small, small, and medium trucks, willing to pay a toll to use an HOT lane; and,
 1. Large/combination trucks, willing to pay a toll to use an HOT lane.
 
-The highway assignment results in estimates of congested speed; the [[LoadedHighway]] page details the output from this step. Please see the scripts themselves for complete details regarding the conversion of trip lists to trip tables and the highway assignment. The code which implements this step is shown below. Note that the *PrepAssign.job* routine is only called when the ITER environment variable is greater than 0 (no trip lists existing prior to the first iteration; the 0th iteration of [[RunIterationBatch]] only assigns the warm start trip tables to the highway network, as discussed in [[RunModelBatch]]).
+The highway assignment results in estimates of congested speed; the [[LoadedHighway]] page details the output from this step. Please see the [scripts](https://github.com/BayAreaMetro/travel-model-one/tree/master/model-files/scripts/assign) themselves for complete details regarding the conversion of trip lists to trip tables and the highway assignment. The code which implements this step is shown below. Note that the *PrepAssign.job* routine is only called when the ITER environment variable is greater than 0 (no trip lists existing prior to the first iteration; the 0th iteration of [[RunIterationBatch]] only assigns the warm start trip tables to the highway network, as discussed in [[RunModelBatch]]).
+
+```
+if %ITER% GTR 0 (
+	runtpp CTRAMP\scripts\assign\PrepAssign.job
+	if ERRORLEVEL 2 goto done
+)
+runtpp CTRAMP\scripts\assign\HwyAssign.job
+if ERRORLEVEL 2 goto done
+copy CTRAMP\scripts\skims\trnAssign.bat trnAssign_iter%ITER%.bat
+call trnAssign_iter%ITER%.bat
+if ERRORLEVEL 2 goto done
+```
 
 ## Step 5: Prepare the networks for the next iteration
 
