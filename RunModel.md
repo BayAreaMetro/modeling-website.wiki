@@ -25,7 +25,7 @@ MTC runs the model by calling a series of commands stored in an MS-DOS batch fil
    * Performs highway assignment;
    * Performs transit assignment
    * Notifies our slack channel that the iteration is complete
-* Create destination choice logsums
+* Create destination choice logsums ([RunLogsums.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/RunLogsums.bat))
 * Summarization steps
 * Shuts down the Cube Voyager nodes as and the java processes
 * Notifies our slack channel that the model run is complete
