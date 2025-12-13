@@ -227,7 +227,36 @@ call CTRAMP\scripts\database\SkimsDatabase.job
 if ERRORLEVEL 2 goto done
 ```
 
-## Step 12: Directory clean up
+## Step 12: Prepare inputs for EMFAC
+
+This step was added in Plan Bay Area 2050 (RTP2021) modeling work to automate the post-processing of Travel Model output data to feed into the Emission Factors (EMFAC) model. See details on the [[From-Travel-Model-To-EMFAC]] page.
+
+## Step 13: Build destination choice logsums
+
+Calculates accessibilities (logsums) by doing a partial model run of the mtcTourBased CT-RAMP model [MTCCreateLogsums](https://github.com/BayAreaMetro/travel-model-one/blob/master/core/projects/mtc/src/java/com/pb/mtc/ctramp/MTCCreateLogsums.java). The parameters are set at run time by [RuntimeConfiguration.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/preprocess/RuntimeConfiguration.py#L777), saved as `logsums.properties` in the CTRAMP/runtime folder in the model run directory.
+
+```
+call RunLogsums
+if ERRORLEVEL 2 goto done
+```
+
+## Step 14: Core summaries
+
+Summaries key metrics from disaggregated model output, including synthetic households and persons, trips, tours, land use, and network dat. Core summaries include data on auto ownership, active transportation, activity patterns (tour/trip spatial and geographic patterns), travel cost, travel time, vehicle miles traveled, O-D patterns. See [CoreSummaries documentation](https://github.com/BayAreaMetro/travel-model-one/tree/master/model-files/scripts/core_summaries) for more details.
+
+## Step 15: Cobra Metrics
+
+Runs a series of scripts to convert direct model output to intermediate summaries, and then rolls up those summaries into a set of Benefit/Cost metrics. Mainly serve RTP/SCS. See [RunMetrics.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/utilities/RTP/RunMetrics.bat) for more details.
+
+## Step 16: Scenario Metrics
+
+Runs a series of scripts to convert direct model output to intermediate summaries, and then rolls up those summaries into a set of SCENARIO metrics. It's similar to `RunMetrics.bat` (previous step) and uses many of the same scripts. Mainly serve RTP/SCS. See [RunScenarioMetrics.bat](https://github.com/BayAreaMetro/travel-model-one/blob/master/utilities/RTP/RunScenarioMetrics.bat) for more details.
+
+## Step 17: Off-model Calculation (only for 2035 and 2050)
+
+Runs a series of steps to convert model output to data needed for off-model calculation, copy and update the off-model calculator templates. This automated process was created in Plan Bay Area 2050+ (RTP2025). See the [off-model calculation documentation](https://github.com/BayAreaMetro/travel-model-one/tree/master/utilities/RTP/Emissions/Off%20Model%20Calculators) for more details.
+
+## Step 18: Directory clean up
 
 Prior to ending the model run, the PATH variable is restored to its original condition, the Cube script log files are moved to the *\logs* directory, and temporary Cube script files are deleted. The implementation code is shown below.
 
@@ -238,5 +267,4 @@ del *.script.*
 del *.script
 ```
 
-
--- Main.LisaZorn - 28 Apr 2017
+-- Main.LisaZorn - 28 Apr 2017 / Updated 12 Dec 2025
