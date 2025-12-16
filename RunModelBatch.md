@@ -233,7 +233,12 @@ This step was added in Plan Bay Area 2050 (RTP2021) modeling work to automate th
 
 ## Step 13: Build destination choice logsums
 
-Calculates accessibilities (logsums) by doing a partial model run of the mtcTourBased CT-RAMP model [MTCCreateLogsums](https://github.com/BayAreaMetro/travel-model-one/blob/master/core/projects/mtc/src/java/com/pb/mtc/ctramp/MTCCreateLogsums.java). The parameters are set at run time by [RuntimeConfiguration.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/preprocess/RuntimeConfiguration.py#L777), saved as `logsums.properties` in the CTRAMP/runtime folder in the model run directory.
+Calculates accessibilities (logsums), including to be applied in the land use model. The steps in this process are as follows: 
+
+1. A partial model run of the mtcTourBased CT-RAMP model [MTCCreateLogsums](https://github.com/BayAreaMetro/travel-model-one/blob/master/core/projects/mtc/src/java/com/pb/mtc/ctramp/MTCCreateLogsums.java). The parameters are set at run time by [RuntimeConfiguration.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/preprocess/RuntimeConfiguration.py#L777), saved as `logsums.properties` in the CTRAMP/runtime folder in the model run directory. 
+2. Joining logsum outputs to households for easier mapping ([logsumJoiner.R](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/core_summaries/logsumJoiner.R)).
+3. Summarizing accessibility markets ([AccessibilityMarkets.R](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/core_summaries/AccessibilityMarkets.R)).
+4. Calculating a single accessibility values (weighted relative logsums) for each subzone to be applied to parcels in the land use model ([createAccessibilitiesForBAUS.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/core_summaries/createAccessibilitiesForBAUS.py)).
 
 ```
 call RunLogsums
@@ -267,4 +272,4 @@ del *.script.*
 del *.script
 ```
 
--- Main.LisaZorn - 28 Apr 2017 / Updated 12 Dec 2025
+-- Main.LisaZorn - 28 Apr 2017 / Updated YuqiWang - 12 Dec 2025
