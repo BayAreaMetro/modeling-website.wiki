@@ -26,6 +26,7 @@
 * [[LoadedTransit]] - Model simulation results specific to transit routes
 * [[ShadowPrice]] - Implementation details of destination choice shadow pricing
 * [CoreSummaries](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/core_summaries/Readme.md) - Core Summaries tables
+* [[Logsums]] - Mandatory/non-mandatory logsums and accessibility markets
 
 ## Definitions of key parameters
 
@@ -33,4 +34,4 @@
 * [[TravelModes]] - Definitions of means of travel
 * [[SpeedCapacity]] - Free flow speed and capacity look up tables
 
--- Main.DavidOry - 06 Jun 2011
+-- Main.YuqiWang - 16 Dec 2025
