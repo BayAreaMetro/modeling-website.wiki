@@ -40,7 +40,7 @@ Generated from households and persons datasets, by [AccessibilityMarkets.R](http
 | walk_subzone         | Walk to transit sub-zone       | Integer, 0 - cannot walk to transit; 1 - short-walk to transit; 2 - long-walk to transit                                                    |
 | walk_subzone_label         | Walk to transit sub-zone label       | String, "Cannot walk to transit", "Short-walk to transit", "Long-walk to transit"|
 | incQ         | Annual household income ($2000) quartile label       | Integer, 1 - lowInc, 2 - medInc, 3 - highInc, 4 - veryHighInc |
-| incQ_label           | Annual household income ($2000) quartile label                          | String, "veryLowInc", "lowInc", "medInc", "highInc"                |
+| incQ_label           | Annual household income ($2000) quartile label                          | String, "lowInc", "medInc", "highInc", "veryHighInc"|
 | autoSuff       | Household auto sufficiency label (workers vs. autos)     | Integer, 0 - zero auto, 1 - autos less than workers, 2 - autos equal to or greater than workers |
 | autoSuff_label       | Household auto sufficiency label (workers vs. autos)     | String, "0_autos" (zero auto), "autos_lt_workers" (less than), "autos_ge_workers" (equal to or greater than) |
 | hasAV                | Indicator for autonomous vehicle ownership     | 0 (no AV), 1 (has AV)                                      |
