@@ -21,8 +21,8 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 | HHINCQ3 | Households in the second highest income quartile (between $60,000 and $100,000 in $2000) | Integer, 0 and up |   |
 | HHINCQ4 | Households in the highest income quartile (more than $100,000 in $2000) | Integer, 0 and up |   |
 | TOTACRE | Total acres | Float, 0.0 and up |   |
-| RESACRE | Acres occupied by residential development | Integer, 0 and up |   |
-| CIACRE | Acres occupied by commercial or industrial development | Integer, 0 and up |   |
+| RESACRE | Acres occupied by residential development| Integer, 0 and up | This is used to calculate density index. See [Zonal Density calculation](https://github.com/BayAreaMetro/travel-model-one/blob/master/core/projects/mtc/src/java/com/pb/mtc/ctramp/MtcModeChoiceDMU.java#L138)|
+| CIACRE | Acres occupied by commercial or industrial development | Integer, 0 and up | This is used to calculate density index. See [Zonal Density calculation](https://github.com/BayAreaMetro/travel-model-one/blob/master/core/projects/mtc/src/java/com/pb/mtc/ctramp/MtcModeChoiceDMU.java#L138)  |
 | SHPOP62P | Share of the population age 62 or older | Float, 0.0 to 1.00 |   |
 | TOTEMP | Total employment | Integer, 0 and up |   |
 | AGE0004 | Persons age 0 to 4 | Integer, 0 and up |   |
