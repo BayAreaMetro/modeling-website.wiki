@@ -31,10 +31,9 @@ CONTENTS
 How a transportation project is reflected in the Travel Model One network is specified by the following _**two sets of modeling files**_:
 1) **project definitions**
 
-Project definition - often also called as "project coding files" or "project cards" - represents how a project will change the network, e.g. modifying the transit services or freeway lanes in a certain year (referred to as the “opening year”). Information of project definition generally comes from the Fact Sheet of each project. The Fact Sheet is usually created by MTC planning staff in collaboration with project sponsors. Project definitions are stored in local Git repositories in the Box folder "TM1_NetworkProjects". 
+Project definition - often also called as "project coding files" or "project cards" - represents how a project will change the network, e.g. modifying the transit services or freeway lanes in a certain year (referred to as the “opening year”). Information of project definition generally comes from the Fact Sheet of each project. The Fact Sheet is usually created by MTC planning staff in collaboration with project sponsors. Project definitions are stored in local Git repositories in `M:\Application\Model One\NetworkProjects`. 
 
-In the [TM1 network project Box folder](https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x), each subfolder represents one project, coded as a local Git repository (that is not on GitHub). A local Git repository saves the commit history locally, in the .git folder, instead of remotely on GitHub.
-Occasionally, even with the Box Driver installed locally, Box has challenges syncing the complete Git history down to the local drive, causing the local files to miss the latest project coding changes committed by other modelers. To resolve this, MTC staff recommend installing [Visual Studio Code](https://code.visualstudio.com/) and open the entire [TM1 network project Box folder](https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x) in VS Code, which would force Box to sync down all the commits.
+In `M:\Application\Model One\NetworkProjects`, each subfolder represents one project, coded as a local Git repository (that is not on GitHub). A local Git repository saves the commit history locally, in the .git folder, instead of remotely on GitHub.
 
 2) **network specification**
 
@@ -67,7 +66,7 @@ These instructions are written assuming installation on Windows (tested on Windo
 * **Install [Github Desktop](https://desktop.github.com/).**  You can use this for the next step, cloning *NetworkWrangler* from Github, and also for committing changes to the *NetworkWrangler* network configuration back to github.
 * **Clone [NetworkWrangler from Github](https://github.com/BayAreaMetro/NetworkWrangler)** and keep track of where you cloned it.  We typically clone it into our personal `Documents` folder or `Documents\GitHub`.  For example, Flavia's installation is in `C:\Users\ftsang\Documents\GitHub\NetworkWrangler`.
 * **Install [Git](https://git-scm.com/downloads).**  This is related to, but not the same as the [GitHub Desktop application](https://desktop.github.com/); we'll need it because projects are coded as local git repositories (that are not on Github).  This is typically installed in `C:\Program Files\Git`.
-* **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network) which is cloned to `M:\Application\Model One\Networks\TM1_2015_Base_Network`
+* **Verify that the M drive is mounted and available.** 2015 base networks are available here: [TM1_2015_Base_Network](https://github.com/BayAreaMetro/TM1_2015_Base_Network).
 
 ### Installation
 
@@ -191,17 +190,10 @@ For [`build_network_mtc_futures.py`](https://github.com/BayAreaMetro/NetworkWran
 
 ```dosbatch
 :: Set this to the location where the 2015 base network is cloned from https://github.com/BayAreaMetro/TM1_2015_Base_Network
-(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_2015_Base_Network=M:\Application\Model One\Networks\TM1_2015_Base_Network"
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_2015_Base_Network=E:\GitHub\TM1_2015_Base_Network"
 To make your changes take effect please reactivate your environment
-:: Set this to your BOX path where the TM1_NetworkProjects are located (https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x)
-(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=E:\Box\Modeling and Surveys\TM1_NetworkProjects"
-To make your changes take effect please reactivate your environment
-(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
-```
-Note: currently, TM1_NetworkProjects is on Box. When running NetworkWrangler on a shared modeling server where Box is not installed, when remoting into the modeling server via Remote Desktop Connection, include local TM1_NetworkProjects directory in the "Local Resources" option - this allows accessing local Box folder from the modeling server. Then, use tsclient to access the TM1_NetworkProjects folder and set the environment variable as the following example:
-```dosbatch
-:: Set this to your BOX path where the TM1_NetworkProjects are located (https://mtcdrive.box.com/s/cs0dmr987kaasmi83a6irru6ts6g4y1x)
-(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=\\tsclient\C\Users\ywang\Box\Modeling and Surveys\TM1_NetworkProjects"
+:: Set this to the path where the TM1 NetworkProjects are located
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=M:\Application\Model One\NetworkProjects"
 To make your changes take effect please reactivate your environment
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
 ```
