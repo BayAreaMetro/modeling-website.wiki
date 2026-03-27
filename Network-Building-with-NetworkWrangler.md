@@ -196,6 +196,7 @@ To make your changes take effect please reactivate your environment
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=M:\Application\Model One\NetworkProjects"
 To make your changes take effect please reactivate your environment
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda activate NetworkWrangler
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars list
 ```
 
 [[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
