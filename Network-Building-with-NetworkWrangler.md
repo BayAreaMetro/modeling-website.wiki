@@ -468,3 +468,10 @@ Alternatively, you may specify, `-—create_project_diff [project_name]` to crea
 Additionally, if a project has additional complications requiring a special tableau for visualizing the differences (beyond the [default versions](https://github.com/BayAreaMetro/NetworkWrangler/tree/master/ProjectMapping)), then that tableau can be added to the network project and it will be used instead.
 
 This way, a visualization of the project can be added to the project's Asana task for QA as a screenshot. Alternatively, if the project is too complicated for a screenshot to suffice, the project visualization tableau may be published to MTC's tableau online for others to review the changes.
+
+## Other helper tools
+It is sometime preferrable to view the network in ArcGIS where more visualization configs are available (e.g. adding an arrow to show a link's direction, offsetting overlapping links). [cube_to_shapefile.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/utilities/cube-to-shapefile/cube_to_shapefile.py) converts a Cube network into shapefiles. Example calls:
+
+`python cube_to_shapefile.py ..\\hwy\\freeflow.net --linefile ..\\trn\\transitLines.lin`
+
+`python cube_to_shapefile.py ..\\hwy\\freeflow.net --linefile ..\\trn\\transitLines.lin --trn_stop_info "E:\\GitHub\\TM1_2015_Base_Network\\Node Description.xls"`
