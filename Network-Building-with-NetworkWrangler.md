@@ -473,5 +473,3 @@ This way, a visualization of the project can be added to the project's Asana tas
 It is sometime preferrable to view the network in ArcGIS where more visualization configs are available (e.g. adding an arrow to show a link's direction, offsetting overlapping links). [cube_to_shapefile.py](https://github.com/BayAreaMetro/travel-model-one/blob/master/utilities/cube-to-shapefile/cube_to_shapefile.py) converts a Cube network into shapefiles. Example calls:
 
 `python cube_to_shapefile.py ..\\hwy\\freeflow.net --linefile ..\\trn\\transitLines.lin`
-
-`python cube_to_shapefile.py ..\\hwy\\freeflow.net --linefile ..\\trn\\transitLines.lin --trn_stop_info "E:\\GitHub\\TM1_2015_Base_Network\\Node Description.xls"`
