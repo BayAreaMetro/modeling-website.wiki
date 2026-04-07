@@ -63,7 +63,7 @@ For example, for model run, `2035_TM161_FBP_Plan_16`, the following setting shou
     set offModelCalculatorVersion=FBP_v3_update2005
     ::set offModelCalculator_masterLog_DIR=M:\Application\Model One\RTP2025\off_model_master_log
 
-For QAQC purposes and for best practice, compare a diff between the model run SetUpModel.bat and previous model run .bat script to ensure all the necessary changes were made and adopted. 
+**For QAQC purposes and for best practice, compare a diff between the model run SetUpModel.bat and previous model run .bat script to ensure all the necessary changes were made and adopted. **
 
 ## Step 4: Run `SETUPnRUN.bat`
 Once `SetUpModel.bat has been configured and reviewed, run `SETUPnRUN.bat` from the model run folder. This script will:
