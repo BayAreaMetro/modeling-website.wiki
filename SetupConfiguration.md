@@ -15,7 +15,7 @@ For example, the model run, `2035_TM161_FBP_Plan_16`, indicates this is a 2035 M
 
 The MTC travel model requires the model run folder to include two directories, `CTRAMP` and `INPUT` and one [MS DOS batch file](http://en.wikipedia.org/wiki/MS-DOS_batch_files), [`RunModel.bat`](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/RunModel.bat). 
 
-Currently, MTC staff have been using [SetUpModel.bat](https://github.com/BayAreaMetro/travel-model-one/tree/master/utilities/RTP/config_RTP2025) and [SETUPnRUN.bat](https://github.com/BayAreaMetro/travel-model-one/blob/b897654bc9c7444972b36c49249bbbe12798e2f4/utilities/check-setupmodel/SETUPnRUN.bat) to perform this step, as it creates transparency regarding the source of these files. These .bat files can be copied from GitHub or from a previous model run. 
+Currently, MTC staff have been using [SetUpModel.bat](https://github.com/BayAreaMetro/travel-model-one/tree/master/utilities/RTP/config_RTP2025) and [SETUPnRUN.bat](https://github.com/BayAreaMetro/travel-model-one/blob/b897654bc9c7444972b36c49249bbbe12798e2f4/utilities/check-setupmodel/SETUPnRUN.bat) to perform this step, as it creates transparency regarding the source of these files. These .bat files can be copied from GitHub or from a previous model run, ideally one for the same year as current model run. 
 
 ## Step 3: Configure `SetUpModel.bat`
 
