@@ -4,28 +4,23 @@
 
 _Model Version 0.5 - 1.6_
 
-[[Travel-Model-One-Overview]] - An overview of the travel modeling suite
+### **Model Overview**
 
-[[ComputingEnvironment]] - Description of the hardware and software used by the model
+* [[Travel-Model-One-Overview]] - An overview of the travel modeling suite
+* [[ModelSchematic]] - Graphic representation of the model choices and sequence
+* [[UtilityExpressionCalculator]] - The Excel spreadsheets used to define the utility expressions in the choice models
 
-[[SystemDesign]] - Description of the manner in which the model utilizes hardware and software
+### **Model Use**
+* [[SystemDesign]] - Description of the manner in which the model utilizes hardware and software
+* [[ComputingEnvironment]] - Description of the hardware and software used by the model
+* [[SetupConfiguration]] - Preparing to execute the model
+* [[RunModel]] - Steps to execute the model
+* [[QAQC-Interpretation-Tools]] - Tableaus workbooks and other summaries to help QAQC model input and interpret model results.
+* [[Emissions-Modeling-at-MTC]] - Documentation on Emissions Modeling
 
-[[SetupConfiguration]] - Preparing to execute the model
+### **Model Files**
+* [[NetworkCoding]] - Network coding instructions
+* [[InputFiles]] - A list and description of the model's input files
+* [[PropertiesFile]] - Description of the parameters and inputs defined in the file that controls the demand models
+* [[DataDictionary]] - Definitions of variables in key files
 
-[[InputFiles]] - A list and description of the model's input files
-
-[[PropertiesFile]] - Description of the parameters and inputs defined in the file that controls the demand models
-
-[[RunModel]] - Steps to execute the model
-
-[[ModelSchematic]] - Graphic representation of the model choices and sequence
-
-[[UtilityExpressionCalculator]] - The Excel spreadsheets used to define the utility expressions in the choice models
-
-[[NetworkCoding]] - Network coding instructions
-
-[[DataDictionary]] - Definitions of variables in key files
-
-[[Emissions-Modeling-at-MTC]] - Documentation on Emissions Modeling
-
-[[QAQC-Interpretation-Tools]] - Tableaus workbooks and other summaries to help QAQC model input and interpret model results.
