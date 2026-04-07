@@ -15,6 +15,8 @@ _Model Version 0.5 - 1.6_
 * [[ComputingEnvironment]] - Description of the hardware and software used by the model
 * [[SetupConfiguration]] - Preparing to execute the model
 * [[RunModel]] - Steps to execute the model
+  * [[RunModelBatch]] - Detailed documentation on Run Model Batch step
+  * [[RunIterationBatch]] - Detailed documentation on Run Iteration Batch step, a substep of the RunModel 
 * [[QAQC-Interpretation-Tools]] - Tableaus workbooks and other summaries to help QAQC model input and interpret model results.
 * [[Emissions-Modeling-at-MTC]] - Documentation on Emissions Modeling
 
