@@ -4,7 +4,10 @@
 
 # Run the Model
 
-This page provides instructions for executing the travel model. For a description of the underlying computing environment, see the [[ComputingEnvironment]] page; for a general description of the underlying system design, see the [[SystemDesign]] page; for a description of the configuration files likely needing to be modified before executing the model, see the [[SetupConfiguration]] page.
+This page provides instructions for executing the travel model. 
+> For a description of the underlying computing environment, see the [[ComputingEnvironment]] page  
+> For a general description of the underlying system design, see the [[SystemDesign]] page  
+> For a description of the configuration files likely needing to be modified before executing the model, see the [[SetupConfiguration]] page.
 
 These instructions are for the simplified single-server run that we're running these days.  We used to run across several nodes but now we run the model on a single machine.
 
