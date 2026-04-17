@@ -7,9 +7,11 @@
 This page provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files.
 
 ## Step 1: Create the model run folder
-On the modeling machine, create a model run folder with the following naming convention: `{Year}_{Model Version}_{Type of Run (i.e., IPA, [DBP,FBP]_NoProject, [DBP,FBP]_Plan, TIP/STIP}_{Iteration}`
+On the modeling machine, create a model run folder on the local drive with the following naming convention: `{Year}_{Model Version}_{Type of Run (i.e., IPA, [DBP,FBP]_NoProject, [DBP,FBP]_Plan, TIP/STIP}_{Iteration}`
 
 For example, the model run, `2035_TM161_FBP_Plan_16`, indicates this is a 2035 Model Run using TM 1.6.1 for the FBP Plan.
+
+****NOTE: Make sure there is enough space on the modeling machine prior to running! Each model run take about ~50 GB ****
 
 ## Step 2: Copy `SetUpModel.bat` and `SETUPnRUN.bat`
 
