@@ -11,7 +11,7 @@ On the modeling machine, create a model run folder on the local drive with the f
 
 For example, the model run, `2035_TM161_FBP_Plan_16`, indicates this is a 2035 Model Run using TM 1.6.1 for the FBP Plan.
 
-**NOTE: Make sure there is enough space on the modeling machine prior to running! Each model run take about ~50 GB**
+**NOTE: Make sure there is enough space on the modeling machine prior to running! Each model run take about ~40 GB**
 
 ## Step 2: Copy `SetUpModel.bat` and `SETUPnRUN.bat`
 
