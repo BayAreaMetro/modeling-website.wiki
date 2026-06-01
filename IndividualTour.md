@@ -20,7 +20,7 @@ Simulation results specific to individual tour decisions.
 | start_hour | Start time of the tour | Integer, 5 to 23, where 5 is the hour from 5 am to 6 am and 23 is the hour from 11 pm to midnight |   |
 | end_hour | End time of the tour | Integer, 5 to 23, where 5 is the hour from 5 am to 6 am and 23 is the hour from 11 pm to midnight |   |
 | tour_mode | Primary (though not necessarily used) travel mode for the tour | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
-| atWork_freq | Number of at work sub-tours (non-zero only for work tours) | Integer |   |
+| atWork_freq | Number of at work sub-tours (non-zero only for work tours) | Integer, 1 - No Subtour, 2 - One Eat, 3 - One Business, 4 - One Maint., 5 - Two Business, 6 - Eat & Business|   |
 | num_ob_stops | Number of out-bound stops on the tour (from home for all tours except at work; from work for at work tours) | Integer |   |
 | num_ib_stops | Number of in-bound stops on the tour (to home for all tours except at work; to work for at work tours) | Integer |   |
 | avAvailable | Autonomous vehicle available, added in Travel Model 1.5 | Integer | |
