@@ -189,8 +189,10 @@ There are a number of network build scripts.  Note that each of these take diffe
 For [`build_network_mtc_futures.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_futures.py) and [`build_network_mtc_blueprint.py`](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/build_network_mtc_blueprint.py), two environment variables are required: **TM1_2015_Base_Network** and **TM1_NetworkProjects**.
 
 ```dosbatch
-:: Set this to the location where the 2015 base network is cloned from https://github.com/BayAreaMetro/TM1_2015_Base_Network
+:: Set this to the location where the 2015 and 2023 base networks is cloned from, https://github.com/BayAreaMetro/TM1_2015_Base_Network and https://github.com/BayAreaMetro/TM1_Base_Network
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_2015_Base_Network=E:\GitHub\TM1_2015_Base_Network"
+To make your changes take effect please reactivate your environment
+(NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_2023_Base_Network=E:\GitHub\TM1_Base_Network"
 To make your changes take effect please reactivate your environment
 :: Set this to the path where the TM1 NetworkProjects are located
 (NetworkWrangler) PS E:\GitHub\NetworkWrangler\scripts> conda env config vars set "TM1_NetworkProjects=M:\Application\Model One\NetworkProjects"
