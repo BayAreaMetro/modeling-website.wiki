@@ -67,3 +67,23 @@ Transit travelers are presented up to 10 path options when deciding how to get f
 | 19 | Taxi (added in [Travel Model 1.5](TravelModel1.5)) |
 | 20 | TNC (Transportation Network Company, or ride-hailing services) - Single party (added in [Travel Model 1.5](TravelModel1.5)) |
 | 21 | TNC - Shared e.g. sharing with strangers (added in [Travel Model 1.5](TravelModel1.5)) |
+
+## Additional Modes used in Summaries - costMode (based on trip mode)
+Corresponding to [Cost Skim](https://github.com/BayAreaMetro/modeling-website/wiki/SimpleSkims#cost-skims).
+
+| Number | Name |
+|---|----|
+| 1 | Drive alone (single-occupant vehicles), <em>not </em>eligibile to use value toll facilities |
+| 2 | Drive alone (single-occupant), eligible to use value toll facilities |
+| 3 | Shared ride 2 (two-occupant vehicles), <em>not </em>eligibile to use value toll facilities |
+| 4 | Shared ride 2 (two-occupant vehicles), eligible to use value toll facilities |
+| 5 | Shared ride 3+ (three-or-more-occupant vehicles), <em>not </em>eligibile to use value toll facilities |
+| 6 | Shared ride 3+ (three-of-more occupant vehicles), eligible to use value toll facilities |
+| 7 | Walk the entire way (no transit, no bicycle) |
+| 8 | Bicycle the entire way (no transit) |
+| 9 | Walk to transit |
+| 10 | Drive to transit - leaving home (trip_mode in [14, 15, 16, 17, 18] and orig_purpose=="home") |
+| 11 | Drive to transit - returning home (trip_mode [14, 15, 16, 17, 18] and dest_purpose=="home") |
+| 19 | Taxi |
+| 20 | TNC - Single party |
+| 21 | TNC - Shared |
