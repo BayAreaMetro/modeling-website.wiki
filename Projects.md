@@ -18,7 +18,7 @@
   * [Interactive Simulated VMT per Capita by Place of Residence Map](https://mtc.maps.arcgis.com/home/item.html?id=2bddae2c822146a7a8e98892a6d4ee2f) ([feature layer](https://mtc.maps.arcgis.com/home/item.html?id=6d25504c0fde416a995d52c62a5d9e4c))
   * [Interactive Simulated VMT per Worker by Place of Employment Map](https://mtc.maps.arcgis.com/home/item.html?id=6253e74fca1d463c92c15011a12a4a69) ([feature layer](https://mtc.maps.arcgis.com/home/item.html?id=5264fa93cf7648469221d1405f6a3174))
 
-* [[PlanBayArea]] - The 2013 Regional Transportation Plan and Sustainable Communities Strategy
+* **[Plan Bay Area](PlanBayArea)** - The 2013 Regional Transportation Plan and Sustainable Communities Strategy
 
 
 * See also the [Data Repository](http://data.mtc.ca.gov/data-repository/) which includes input and output data for multiple projects
