@@ -1,6 +1,11 @@
 [[Home]] > [[Projects]]
 
 ***
+* **[Plan Bay Area 2050+](https://planbayarea.org/technical-resources/plan-bay-area-2050-plus)** - The 2026 Regional Transportation Plan and Sustainable Communities Strategy
+  * [Plan Bay Area 2050+ Supplemental Report - Forecasting and Modeling Report](https://planbayarea.org/digital-library/final-plan-bay-area-2050plus-forecasting-and-modeling-reportpdf)
+  * See the **Technical Methodology** section of [Plan Bay Area 2050+](https://planbayarea.org/technical-resources/plan-bay-area-2050-plus) for additional technical documentation.
+  * See the **Forecast and Modeling Data** section of [Plan Bay Area 2050+ Partner Resources](https://planbayarea.org/technical-resources/plan-bay-area-2050-plus/partner-resources) for model data from the Plan
+
 * **[Plan Bay Area 2050](https://planbayarea.org/technical-resources/previous-plans/plan-bay-area-2050-2021)** - The 2021 Regional Transportation Plan and Sustainable Communities Strategy
   * [Plan Bay Area 2050 Supplemental Report - Forecasting and Modeling Report](https://planbayarea.org/digital-library/plan-bay-area-2050-forecasting-and-modeling-report)
   * [Interactive Maps of Simulated VMT per Capita by Place of Residence and Simulated VMT per Worker by Place of Employment](https://mtc.maps.arcgis.com/home/item.html?id=1df490cd101f4e43b4cd1f5a119dba29)
