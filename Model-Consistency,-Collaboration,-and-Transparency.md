@@ -1,10 +1,5 @@
 [[Home]] > [[TravelModel]] > [[Model Consistency, Collaboration, and Transparency]]
 
-
-# Year 2026
-* MTC Guidance for Model Consistency, Collaboration, and Transparency - These are now included in the OBAB4 CTA Supplemental Agreements (excerpt to be posted soon)
-* [Data tables for Plan Bay Area 2050+](https://mtcdrive.box.com/s/gzj6lh3s4rth787s5c1iav2fskn9q0jd)
-
 # Year 2022
 * [MTC Guidance for Model Consistency, Collaboration, and Transparency](https://mtcdrive.box.com/s/lqy5ddjcznmp7co0hjperb03rtksp1xy)
 * [Data tables for Plan Bay Area 2050](https://mtcdrive.box.com/s/aeyk34g0r828xu12egav1v2j5pq4jb87)
