@@ -13,8 +13,8 @@ Simulation results specific to individual trip decisions.
 | stop_id | Stop number unique to half tour | Integer, in order of trips; -1 if this is a half tour |   |
 | inbound | Inbound stop indicator | Dummy, 1 if the trip is on the inbound leg of the tour, 0 otherwise |   |
 | tour_purpose | Tour purpose, given the type of tour | String, "work_low"; "work_med"; "work_high"; "work_very high"; "university"; "school_high"; "school_grade"; "atwork_business"; "atwork_eat"; "atwork_maint"; "eatout"; "escort_kids"; "escort_no kids"; "othdiscr", "othmaint"; "shopping"; "social" |   |
-| orig_purpose | Purpose at the origin end of the trip | String, "Home", "work_low"; "work_med"; "work_high"; "work_very high"; "university"; "school_high"; "school_grade"; "atwork_business"; "atwork_eat"; "atwork_maint"; "eatout"; "escort_kids"; "escort_no kids"; "othdiscr", "othmaint"; "shopping"; "social" |   |
-| dest_purpose | Purpose at the destination end of the trip | String, "Home", "work_low"; "work_med"; "work_high"; "work_very high"; "university"; "school_high"; "school_grade"; "atwork_business"; "atwork_eat"; "atwork_maint"; "eatout"; "escort_kids"; "escort_no kids"; "othdiscr", "othmaint"; "shopping"; "social" |   |
+| orig_purpose | Purpose at the origin end of the trip | String, "Home", "work"; "university"; "school"; "atwork"; "eatout"; "escort"; "othdiscr", "othmaint"; "shopping"; "social" |   |
+| dest_purpose | Purpose at the destination end of the trip |  String, "Home", "work"; "university"; "school"; "atwork"; "eatout"; "escort"; "othdiscr", "othmaint"; "shopping"; "social" |   |
 | orig_taz | Origin transportation analysis zone | Integer, 1 to 1454 | [Shape file](http://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f#visualize) |
 | orig_walk_segment | Walk to transit origin sub-zone (not located in space) | Integer, 0 - cannot walk to transit; 1 - short walk to transit; 2 - long walk to transit |   |
 | dest_taz | Destination transportation analysis zone | Integer, 1 to 1454 | [Shape file](http://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f#visualize) |
