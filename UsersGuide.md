@@ -9,6 +9,8 @@ _Model Version 0.5 - 1.6_
 * [[Travel-Model-One-Overview]] - An overview of the travel modeling suite
 * [[ModelSchematic]] - Graphic representation of the model choices and sequence
 * [[UtilityExpressionCalculator]] - The Excel spreadsheets used to define the utility expressions in the choice models
+  * [[UECDataSheet]] - Detailed documentation of the data sheet in the UEC spreadsheets
+  * [[UECUtilitySheet]] - Detailed documentation of the utility sheets and how variables are specified
 
 ### **Model Use**
 * [[SystemDesign]] - Description of the manner in which the model utilizes hardware and software
