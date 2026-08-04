@@ -9,7 +9,7 @@ Simulation results specific to individual tour decisions.
 | hh_id | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
 | person_id | Unique person ID number | Long integer, any value | [Synthetic population person file](PopSynPerson), [[Person]] |
 | person_num | Person number unique to the household | Integer, 1 to household size | [[Person]] |
-| person_type | Person lifestage/employment type | Integer, 1 - Full-time worker; 2 - Part-time worker; 3 - University student; 4 - Nonworker; 5 - Retired; 6 - Student of non-driving age; 7 - Student of driving age; 8 - Child too young for school |   |
+| person_type | Person lifestage/employment type | Integer, 1 - Full-time worker; 2 - Part-time worker; 3 - University student; 4 - Nonworker; 5 - Retired; 6 - Student of driving age; 7 - Student of non-driving age; 8 - Child too young for school |   |
 | tour_id | Individual tour number unique to the person | Integer, 0 (1 individual tour), 1, 2, 3, or 4 (5 individual tours) |   |
 | tour_category | Type of tour | String, "MANDATORY"; "INDIVIDUAL_NON_MANDATORY"; "AT_WORK" |   |
 | tour_purpose | Tour purpose, given the type of tour | String, "work_low"; "work_med"; "work_high"; "work_very high"; "university"; "school_high"; "school_grade"; "atwork_business"; "atwork_eat"; "atwork_maint"; "eatout"; "escort_kids"; "escort_no kids"; "othdiscr", "othmaint"; "shopping"; "social" |   |
