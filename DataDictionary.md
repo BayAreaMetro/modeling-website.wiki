@@ -15,6 +15,7 @@
 * [[Household]] - Model simulation results specific to households
 * [[Person]] - Model simulation results specific to persons
 * [[MandatoryLocation]] - Model simulation results specific to mandatory location decisions
+* [[AllTours]] - Model simulation results specific to tours
 * [[IndividualTour]] - Model simulation results specific to individual tours
 * [[IndividualTrip]] - Model simulation results specific to individual trips
 * [[JointTour]] - Model simulation results specific to joint tours
