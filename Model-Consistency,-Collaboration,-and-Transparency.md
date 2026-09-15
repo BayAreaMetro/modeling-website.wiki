@@ -2,7 +2,7 @@
 
 # Year 2026
 * [MTC Guidance for Model Consistency, Collaboration, and Transparency](https://mtcdrive.box.com/s/k2vmdm6vsallcgxyck8qw5xh88z5f3db)
-* [Data tables for Plan Bay Area 2050+](https://mtcdrive.box.com/s/gzj6lh3s4rth787s5c1iav2fskn9q0jd) (draft, subject to change) along with a [csv version](https://mtcdrive.box.com/s/6ff2foxepf0i65k34cz8hikrvgwirbo9) of the same data
+* [Data tables for Plan Bay Area 2050+](https://mtcdrive.box.com/s/gzj6lh3s4rth787s5c1iav2fskn9q0jd) along with a [csv version](https://mtcdrive.box.com/s/4qj6q3y0h1bgqdgktaw38m7v70kwusub) of the same data
 
 # Year 2022
 * [MTC Guidance for Model Consistency, Collaboration, and Transparency](https://mtcdrive.box.com/s/lqy5ddjcznmp7co0hjperb03rtksp1xy)
