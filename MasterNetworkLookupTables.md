@@ -69,7 +69,7 @@ Definition of variables included in the master network.
 | 3 | Expressway |
 | 4 | Collector |
 | 5 | Freeway ramp |
-| 6 | Dummy link |
+| 6 | Centroid connectors, managed lane link connectors, etc.|
 | 7 | Major arterial |
 | 8 | [ITS](https://en.wikipedia.org/wiki/Intelligent_transportation_system)-managed Freeway (not relevant to pricing or tolling) |
 | 9 | Special facility |
