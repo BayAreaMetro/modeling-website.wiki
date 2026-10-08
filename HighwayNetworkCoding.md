@@ -21,7 +21,6 @@ Input network (freeflow.net) attributes:
 | YEAR | Year | 0 |
 | FFS | Free Flow Speed | 60 |
 | FFT | Free Flow Time | 14.1 |
-| FT2000 | Facility Type in Year 2000 | 2 |
 | GL | County Code. 1=San Francisco; 2=San Mateo; 3=Santa Clara; 4=Alameda; 5=Contra Costa; 6=Solano; 7= Napa; 8=Sonoma; 9=Marin; 10=external | 4 |
 | LANES | Number of Lanes | 2 |
 | AT | [Area Type](https://github.com/BayAreaMetro/modeling-website/wiki/MasterNetworkLookupTables#area-type-at) | 2 |
@@ -40,7 +39,6 @@ Input network (freeflow.net) attributes:
 |----------|-------------|---------|
 | METER | Ramp meter present, set If(FT2000=8) | 1 |
 | FT | Facility type modified IF (FT=8) FT=5 | 2 |
-| FT2000 | Facility type in year 2000 modified IF (FT2000=8) FT2000=5 | 2 |
 | CAPCLASS | Capacity class type, set by [AT](MasterNetworkLookupTables), [FT](MasterNetworkLookupTables), [TOS](MasterNetworkLookupTables) and SIGCOR type lookup | 19 |
 | FFS | Free flow speed, set by CAPCLASS | 60 |
 | CAP | Capacity per lane, set by CAPCLASS | 1950 |
