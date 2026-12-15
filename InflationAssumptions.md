@@ -51,5 +51,6 @@ Price indices assumed in the MTC Travel Model<br />
 | 2023 | 339.05 | 1.88 | 1.49 |
 | 2024 | 348.42 | 1.93 | 1.53 |
 | 2025 | 356.01 | 1.98 | 1.57 |
+| 2026 | 365.91 | 2.03 | 1.61 |
 
-Updated 2026 Apr 20; 2025 is annual.
+Updated 2026 Dec 14; 2026 is from the first half of 2026.
