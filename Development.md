@@ -44,10 +44,8 @@ The COVID-19 pandemic has brought about profound changes in travel pattern acros
 * [Year 2010 Validation Technical Memorandum](https://mtcdrive.box.com/s/sgin680x0xnum12dy9oje9tjb8yaach3)
 
 ## Travel Model One (v 0.0, 0.1) - Released December 2010 (v 0.0) and March 2011 (v 0.1)
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_12_08_In-progress_Calibration.pps" target="_blank" title="In-progress Calibration Technical Presentation"> In-progress Calibration Technical Presentation</a> - Interim results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Presentations/2010_11_10_In-progress_Validation.pps" target="_blank" title="In-progress Validation Technical Presentation"> In-progress Validation Technical Presentation</a> - Interim results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_04_28_Draft_Calibration_and_Validation.pdf" target="_blank" title="Draft Calibration and Validation Technical Report">*DRAFT* Calibration and Validation Technical Report</a> - Draft final results
-* <a href="http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2011_10_20_RELEASE_Comparison_to_Trip_Based_Model.pdf" target="_blank" title="Comparison to Legacy Trip-based Model Technical Paper">Comparison to Legacy Trip-based Model Technical Paper</a> - <em>Travel Model One </em>and _BAYCAST_
+* <a href="https://mtcdrive.box.com/s/2u2xmvnrvl99ei1yyj40icne15ezppej" target="_blank" title="Draft Calibration and Validation Technical Report">*DRAFT* Calibration and Validation Technical Report</a> - Draft final results
+* <a href="https://mtcdrive.box.com/s/kbrvwgsazh64436qub6crip04iyksy9s" target="_blank" title="Comparison to Legacy Trip-based Model Technical Paper">Comparison to Legacy Trip-based Model Technical Paper</a> - <em>Travel Model One </em>and _BAYCAST_
 * <a href="https://mtcdrive.box.com/s/l0r5g5s1rgd3vmoa3ro6qizdzu9z3636" target="_blank" title="Initial Examination of Volume Delay Functions using Caltrans Performance Measurement System Data"> Development Memorandum</a> - Initial Examination of <em>Travel Model One </em>Volume Delay Functions using PeMS data
 
 ## Typical Weekday Flows and Speeds on Freeways
